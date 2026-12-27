@@ -3,107 +3,583 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>苑泽宇 · 简历</title>
+<title>苑泽宇 · Alan Yuan</title>
+<meta name="description" content="苑泽宇（Alan Yuan）—— 四川大学软件工程本科，个人在线简历。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650&display=swap" media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650&display=swap" /></noscript>
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('alan-theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    } catch (e) {}
+  })();
+</script>
 <style>
-  :root { --ink: #111; --muted: #555; --line: #222; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: #f4f4f4; color: var(--ink);
-    font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", -apple-system, sans-serif;
-    line-height: 1.65; font-size: 14px;
+  :root {
+    --bg: #fdfdfc;
+    --ink: #18181b;
+    --ink-body: #3f3f46;
+    --muted: #737370;
+    --faint: #a1a1aa;
+    --line: #ecece8;
+    --hairline: #f2f2ef;
+    --code-bg: rgba(24, 24, 27, 0.05);
+    --btn-border: rgba(24, 24, 27, 0.12);
+    --btn-hover: rgba(24, 24, 27, 0.04);
+    --link-underline: rgba(24, 24, 27, 0.24);
+    --shadow-dot: #c8c8c2;
+    color-scheme: light;
   }
-  .toolbar { max-width: 800px; margin: 20px auto 0; display: flex; justify-content: space-between; align-items: center; padding: 0 8px; color: #666; font-size: 12px; }
-  .toolbar button { background: #111; color: #fff; border: none; padding: 7px 14px; font-size: 12px; cursor: pointer; border-radius: 3px; }
-  .page { max-width: 800px; margin: 12px auto 40px; background: #fff; padding: 48px 56px; box-shadow: 0 1px 6px rgba(0,0,0,0.08); }
-  header { border-bottom: 2px solid var(--line); padding-bottom: 14px; margin-bottom: 22px; }
-  h1 { margin: 0 0 6px; font-size: 26px; font-weight: 700; letter-spacing: 1px; }
-  h1 span { font-size: 16px; font-weight: 400; color: var(--muted); margin-left: 10px; letter-spacing: 0; }
-  .contact { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
-  section { margin-bottom: 20px; }
-  h2 { font-size: 15px; margin: 0 0 10px; padding-bottom: 4px; border-bottom: 1px solid var(--line); letter-spacing: 2px; }
-  ul { margin: 0; padding-left: 18px; }
-  li { margin-bottom: 4px; }
-  .row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-weight: 600; margin-bottom: 4px; }
-  .row span.sub { font-weight: 400; color: var(--muted); }
-  .item { margin-bottom: 10px; }
-  .item:last-child { margin-bottom: 0; }
-  .note { font-size: 12px; color: #888; margin-top: 20px; text-align: center; }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #111113;
+      --ink: #f4f4f5;
+      --ink-body: #d4d4d8;
+      --muted: #a1a1aa;
+      --faint: #71717a;
+      --line: #27272a;
+      --hairline: #1f1f22;
+      --code-bg: rgba(255, 255, 255, 0.07);
+      --btn-border: rgba(255, 255, 255, 0.14);
+      --btn-hover: rgba(255, 255, 255, 0.06);
+      --link-underline: rgba(244, 244, 245, 0.3);
+      --shadow-dot: #52525b;
+      color-scheme: dark;
+    }
+  }
+
+  html[data-theme="dark"] {
+    --bg: #111113;
+    --ink: #f4f4f5;
+    --ink-body: #d4d4d8;
+    --muted: #a1a1aa;
+    --faint: #71717a;
+    --line: #27272a;
+    --hairline: #1f1f22;
+    --code-bg: rgba(255, 255, 255, 0.07);
+    --btn-border: rgba(255, 255, 255, 0.14);
+    --btn-hover: rgba(255, 255, 255, 0.06);
+    --link-underline: rgba(244, 244, 245, 0.3);
+    --shadow-dot: #52525b;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink-body);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    font-size: 14.5px;
+    line-height: 1.75;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  ::selection { background: rgba(24, 24, 27, 0.1); }
+  html[data-theme="dark"] ::selection { background: rgba(255, 255, 255, 0.16); }
+
+  a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--link-underline);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+  }
+  a:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .wrap {
+    position: relative;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 28px 60px;
+  }
+
+  /* Top utility bar */
+  .topbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 36px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 32px;
+    padding: 0 11px;
+    border: 1px solid var(--btn-border);
+    border-radius: 7px;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 450;
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+  }
+  .btn:hover {
+    color: var(--ink);
+    background: var(--btn-hover);
+  }
+  .btn.icon-only { width: 32px; padding: 0; }
+  .btn svg { width: 14px; height: 14px; stroke-width: 1.6; }
+
+  .theme-icon-sun { display: none; }
+  .theme-icon-moon { display: inline; }
+  html[data-theme="dark"] .theme-icon-sun { display: inline; }
+  html[data-theme="dark"] .theme-icon-moon { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-icon-sun { display: inline; }
+    :root:not([data-theme="light"]) .theme-icon-moon { display: none; }
+  }
+
+  /* Identity */
+  .hero {
+    padding-bottom: 36px;
+    border-bottom: 1px solid var(--line);
+  }
+  .name-line {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin: 0;
+  }
+  h1 {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+  .name-en {
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    color: var(--muted);
+  }
+  .contacts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 24px;
+    margin-top: 16px;
+    font-size: 13.5px;
+  }
+  .contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--ink-body);
+    text-decoration: none;
+    border-bottom: none;
+  }
+  .contact-link span {
+    text-decoration: underline;
+    text-decoration-color: var(--link-underline);
+    text-underline-offset: 4px;
+  }
+  .contact-link:hover span { text-decoration-color: currentColor; }
+  .contact-link svg {
+    width: 14px;
+    height: 14px;
+    stroke-width: 1.6;
+    color: var(--muted);
+    flex-shrink: 0;
+  }
+
+  /* Sections */
+  section {
+    margin-top: 44px;
+  }
+  h2 {
+    margin: 0 0 16px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+  }
+
+  /* Education */
+  .item + .item { margin-top: 24px; }
+  .item-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .item-title {
+    margin: 0;
+    font-size: 15.5px;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .item-title .role-inline {
+    font-weight: 400;
+    color: var(--ink-body);
+    font-size: 14px;
+  }
+  .item-side {
+    font-size: 12.5px;
+    color: var(--muted);
+    font-weight: 400;
+    white-space: nowrap;
+  }
+  .stack {
+    margin-top: 4px;
+    font-size: 12.5px;
+    color: var(--muted);
+    letter-spacing: 0.01em;
+    font-variant-numeric: tabular-nums;
+  }
+  .stack .sep { margin: 0 7px; color: var(--faint); }
+
+  ul.bullets {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+  }
+  ul.bullets li {
+    position: relative;
+    padding-left: 15px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--ink-body);
+  }
+  ul.bullets li + li { margin-top: 5px; }
+  ul.bullets li::before {
+    content: "";
+    position: absolute;
+    left: 1px;
+    top: 0.78em;
+    width: 3.5px;
+    height: 3.5px;
+    border-radius: 50%;
+    background: var(--shadow-dot);
+  }
+
+  .keep { white-space: nowrap; }
+  .skill-val .sep { margin: 0 8px; color: var(--faint); }
+
+  /* Education plain lines */
+  .edu-lines {
+    margin: 10px 0 0;
+    padding: 0;
+    font-size: 14px;
+    color: var(--ink-body);
+  }
+  .edu-lines p { margin: 0; }
+  .edu-lines p + p { margin-top: 4px; }
+  .score {
+    font-variant-numeric: tabular-nums;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  /* Honors */
+  .honors {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 36px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .honors li {
+    text-wrap: pretty;
+    position: relative;
+    padding-left: 15px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--ink-body);
+  }
+  .honors li::before {
+    content: "";
+    position: absolute;
+    left: 1px;
+    top: 0.75em;
+    width: 3.5px;
+    height: 3.5px;
+    border-radius: 50%;
+    background: var(--shadow-dot);
+  }
+
+  /* Skills */
+  .skills {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+  }
+  .skill-row {
+    display: grid;
+    grid-template-columns: 84px 1fr;
+    gap: 12px;
+    align-items: baseline;
+  }
+  .skill-key {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .skill-val {
+    font-size: 14px;
+    color: var(--ink-body);
+  }
+  .skill-val .sep { margin: 0 8px; color: var(--faint); }
+
+  /* Footer */
+  footer {
+    margin-top: 64px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 12.5px;
+    color: var(--faint);
+  }
+  footer a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 12.5px;
+  }
+  footer a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+
+  /* Subtle entrance */
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .hero, section, footer {
+    animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  section:nth-of-type(1) { animation-delay: 0.04s; }
+  section:nth-of-type(2) { animation-delay: 0.08s; }
+  section:nth-of-type(3) { animation-delay: 0.12s; }
+  section:nth-of-type(4) { animation-delay: 0.16s; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero, section, footer { animation: none; }
+  }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 32px 22px 44px; max-width: 100%; }
+    .topbar { margin-bottom: 24px; }
+    h1 { font-size: 28px; }
+    .name-en { font-size: 16px; }
+    .hero { padding-bottom: 24px; }
+    section { margin-top: 36px; }
+    h2 { margin-bottom: 14px; }
+    .honors { grid-template-columns: 1fr; gap: 10px; }
+    .item-head { flex-wrap: nowrap; align-items: baseline; gap: 10px; }
+    .item-side { width: auto; flex-shrink: 0; font-size: 12px; }
+    .skill-row { grid-template-columns: 72px 1fr; gap: 10px; }
+  }
+
   @media print {
-    body { background: #fff; }
-    .toolbar, .note { display: none; }
-    .page { box-shadow: none; margin: 0; padding: 0; max-width: none; }
-    @page { margin: 16mm; }
+    :root, html, body {
+      background: #fff !important;
+      color: #111 !important;
+    }
+    body {
+      font-size: 11.5pt;
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: none;
+      padding: 0;
+      margin: 0;
+    }
+    .topbar { display: none !important; }
+    footer { display: none !important; }
+    .hero, section {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    .hero {
+      padding-bottom: 12pt;
+      border-bottom: 1px solid #ccc;
+    }
+    h1 { font-size: 22pt; color: #000; }
+    .name-en { font-size: 12pt; color: #444; }
+    .contacts { margin-top: 8pt; gap: 6pt 18pt; font-size: 9.5pt; }
+    .contact-link { color: #111; }
+    .contact-link svg { display: none; }
+    section { margin-top: 16pt; break-inside: avoid; }
+    h2 { font-size: 9pt; margin-bottom: 8pt; color: #444; letter-spacing: 0.05em; }
+    .item + .item { margin-top: 11pt; break-inside: avoid; }
+    .item-title { font-size: 11pt; color: #000; }
+    .item-title .role-inline { font-size: 10pt; color: #222; }
+    .item-side, .stack { font-size: 9pt; color: #555; }
+    .stack { margin-top: 1pt; }
+    ul.bullets { margin-top: 4pt; }
+    ul.bullets li { font-size: 10pt; line-height: 1.6; color: #222; }
+    ul.bullets li + li { margin-top: 2pt; }
+    .edu-lines { margin-top: 4pt; font-size: 10pt; }
+    .honors { gap: 4pt 24pt; }
+    .honors li { font-size: 10pt; color: #222; }
+    .skill-row { gap: 10pt; }
+    .skill-key, .skill-val { font-size: 10pt; color: #222; }
+    a { color: #111; text-decoration-color: #999; }
+    @page { size: A4; margin: 14mm 16mm; }
   }
 </style>
 </head>
 <body>
-  <div class="toolbar">
-    <span>Cloudflare Pages Demo · 在线简历</span>
-    <button onclick="window.print()">打印 / 保存为 PDF</button>
-  </div>
-  <main class="page">
-    <header>
-      <h1>苑泽宇 <span>Alan Yuan</span></h1>
-      <div class="contact">
-        <span>四川大学 · 软件工程</span>
-        <span>邮箱：alan.yuan@foxmail.com</span>
-        <span>GitHub：lixiaoshuai-git</span>
+  <div class="wrap">
+    <div class="topbar">
+      <button class="btn icon-only" id="themeBtn" type="button" aria-label="切换深浅色模式" title="切换深浅色模式">
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button class="btn" type="button" onclick="window.print()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        保存 PDF
+      </button>
+    </div>
+
+    <header class="hero">
+      <div class="name-line">
+        <h1>苑泽宇</h1>
+        <span class="name-en">Alan Yuan</span>
+      </div>
+      <div class="contacts">
+        <a class="contact-link" href="mailto:alan.yuan@foxmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>alan.yuan@foxmail.com</span>
+        </a>
+        <a class="contact-link" href="https://github.com/lixiaoshuai-git" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          <span>github.com/lixiaoshuai-git</span>
+        </a>
       </div>
     </header>
 
-    <section>
-      <h2>教育背景</h2>
-      <div class="item">
-        <div class="row"><span>四川大学 · 计算机学院 · 软件工程（本科）</span><span class="sub">成都</span></div>
-        <ul>
-          <li>2024 级本科生，由绿色城市与智慧建造专业平转入软件工程专业。</li>
-          <li>英语：CET-4 530，CET-6 591。</li>
-        </ul>
-      </div>
-    </section>
+    <main>
+      <section id="education">
+        <h2>教育背景</h2>
+        <div class="item">
+          <div class="item-head">
+            <h3 class="item-title">四川大学 <span class="role-inline">· 计算机学院 · 软件工程（本科）</span></h3>
+            <span class="item-side">成都</span>
+          </div>
+          <div class="edu-lines">
+            <p>2024 级本科生，由绿色城市与智慧建造专业平转入软件工程专业。</p>
+            <p>英语成绩：CET-4 <span class="score">530</span>，CET-6 <span class="score">591</span></p>
+          </div>
+        </div>
+      </section>
 
-    <section>
-      <h2>荣誉与奖励</h2>
-      <ul>
-        <li>国家奖学金</li>
-        <li>全国大学生数学竞赛（非数学 A 类）省级三等奖</li>
-        <li>全国计算机等级考试二级</li>
-        <li>赛诺菲 D.I.V.E. 菲凡极客 NextGen 奖学金及实习直通资格</li>
-      </ul>
-    </section>
+      <section id="projects">
+        <h2>项目与实践</h2>
 
-    <section>
-      <h2>项目与实践</h2>
-      <div class="item">
-        <div class="row"><span>云遮挡场景下的遥感图像融合研究（课题组方向）</span></div>
-        <ul>
-          <li>围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。</li>
-          <li>使用 Python、PyTorch 进行实验复现、指标对比与失败案例分析。</li>
-        </ul>
-      </div>
-      <div class="item">
-        <div class="row"><span>校园失物招领平台（后端负责人）</span></div>
-        <ul>
-          <li>基于 Java 8、Servlet、JSP、MySQL、Tomcat 完成后端开发。</li>
-          <li>负责数据库表结构设计与物品智能匹配功能实现。</li>
-        </ul>
-      </div>
-      <div class="item">
-        <div class="row"><span>赛诺菲 D.I.V.E. 菲凡极客项目</span></div>
-        <ul>
-          <li>参与 3 个月项目制实践，完成课题汇报材料制作并担任结项答辩主讲。</li>
-        </ul>
-      </div>
-    </section>
+        <div class="item">
+          <div class="item-head">
+            <h3 class="item-title">云遮挡场景下的遥感图像融合研究</h3>
+            <span class="item-side">课题组方向</span>
+          </div>
+          <div class="stack">Python<span class="sep">·</span>PyTorch<span class="sep">·</span>光学-SAR 多模态分割</div>
+          <ul class="bullets">
+            <li>围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。</li>
+            <li>完成实验指标对比与失败案例分析。</li>
+          </ul>
+        </div>
 
-    <section>
-      <h2>专业技能</h2>
-      <ul>
-        <li>编程语言：Python、Java、C / C++、JavaScript。</li>
-        <li>工具与环境：Git、Linux、MySQL、LaTeX。</li>
-      </ul>
-    </section>
-    <div class="note">Demo 页面 · 联系方式与项目表述可按需修改</div>
-  </main>
+        <div class="item">
+          <div class="item-head">
+            <h3 class="item-title">校园失物招领平台</h3>
+            <span class="item-side">后端负责人</span>
+          </div>
+          <div class="stack">Java 8<span class="sep">·</span>Servlet<span class="sep">·</span>JSP<span class="sep">·</span>MySQL<span class="sep">·</span>Tomcat</div>
+          <ul class="bullets">
+            <li>完成后端功能的开发与实现。</li>
+            <li>负责数据库表结构设计与物品智能匹配功能实现。</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <h3 class="item-title">赛诺菲 D.I.V.E. 菲凡极客项目</h3>
+            <span class="item-side">3 个月项目制实践</span>
+          </div>
+          <ul class="bullets">
+            <li>完成课题汇报材料制作，并担任结项答辩主讲。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="honors">
+        <h2>荣誉与奖励</h2>
+        <ul class="honors">
+          <li>国家奖学金</li>
+          <li>全国计算机等级考试二级</li>
+          <li>全国大学生数学竞赛<span class="keep">（非数学 A 类）</span><span class="keep">省级三等奖</span></li>
+          <li>赛诺菲 D.I.V.E. 菲凡极客 NextGen <span class="keep">奖学金及实习直通资格</span></li>
+        </ul>
+      </section>
+
+      <section id="skills">
+        <h2>专业技能</h2>
+        <div class="skills">
+          <div class="skill-row">
+            <span class="skill-key">编程语言</span>
+            <span class="skill-val"><span class="keep">Python</span><span class="sep">·</span><span class="keep">Java</span><span class="sep">·</span><span class="keep">C / C++</span><span class="sep">·</span><span class="keep">JavaScript</span></span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-key">工具与环境</span>
+            <span class="skill-val"><span class="keep">Git</span><span class="sep">·</span><span class="keep">Linux</span><span class="sep">·</span><span class="keep">MySQL</span><span class="sep">·</span><span class="keep">LaTeX</span></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>苑泽宇 · Alan Yuan</span>
+      <a href="https://github.com/lixiaoshuai-git" target="_blank" rel="noopener">GitHub ↗</a>
+    </footer>
+  </div>
+
+<script>
+  (function () {
+    var btn = document.getElementById('themeBtn');
+    function isDark() {
+      var t = document.documentElement.getAttribute('data-theme');
+      if (t) return t === 'dark';
+      return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    btn.addEventListener('click', function () {
+      var next = isDark() ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('alan-theme', next); } catch (e) {}
+    });
+  })();
+</script>
 </body>
 </html>
