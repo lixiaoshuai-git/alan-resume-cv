@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>苑泽宇 · 简历</title>
+<style>
+  :root { --ink: #111; --muted: #555; --line: #222; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #f4f4f4; color: var(--ink);
+    font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", -apple-system, sans-serif;
+    line-height: 1.65; font-size: 14px;
+  }
+  .toolbar { max-width: 800px; margin: 20px auto 0; display: flex; justify-content: space-between; align-items: center; padding: 0 8px; color: #666; font-size: 12px; }
+  .toolbar button { background: #111; color: #fff; border: none; padding: 7px 14px; font-size: 12px; cursor: pointer; border-radius: 3px; }
+  .page { max-width: 800px; margin: 12px auto 40px; background: #fff; padding: 48px 56px; box-shadow: 0 1px 6px rgba(0,0,0,0.08); }
+  header { border-bottom: 2px solid var(--line); padding-bottom: 14px; margin-bottom: 22px; }
+  h1 { margin: 0 0 6px; font-size: 26px; font-weight: 700; letter-spacing: 1px; }
+  h1 span { font-size: 16px; font-weight: 400; color: var(--muted); margin-left: 10px; letter-spacing: 0; }
+  .contact { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  section { margin-bottom: 20px; }
+  h2 { font-size: 15px; margin: 0 0 10px; padding-bottom: 4px; border-bottom: 1px solid var(--line); letter-spacing: 2px; }
+  ul { margin: 0; padding-left: 18px; }
+  li { margin-bottom: 4px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-weight: 600; margin-bottom: 4px; }
+  .row span.sub { font-weight: 400; color: var(--muted); }
+  .item { margin-bottom: 10px; }
+  .item:last-child { margin-bottom: 0; }
+  .note { font-size: 12px; color: #888; margin-top: 20px; text-align: center; }
+  @media print {
+    body { background: #fff; }
+    .toolbar, .note { display: none; }
+    .page { box-shadow: none; margin: 0; padding: 0; max-width: none; }
+    @page { margin: 16mm; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>Cloudflare Pages Demo · 在线简历</span>
+    <button onclick="window.print()">打印 / 保存为 PDF</button>
+  </div>
+  <main class="page">
+    <header>
+      <h1>苑泽宇 <span>Alan Yuan</span></h1>
+      <div class="contact">
+        <span>四川大学 · 软件工程</span>
+        <span>邮箱：alan.yuan@foxmail.com</span>
+        <span>GitHub：lixiaoshuai-git</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>教育背景</h2>
+      <div class="item">
+        <div class="row"><span>四川大学 · 计算机学院 · 软件工程（本科）</span><span class="sub">成都</span></div>
+        <ul>
+          <li>2024 级本科生，由绿色城市与智慧建造专业平转入软件工程专业。</li>
+          <li>英语：CET-4 530，CET-6 591。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>荣誉与奖励</h2>
+      <ul>
+        <li>国家奖学金</li>
+        <li>全国大学生数学竞赛（非数学 A 类）省级三等奖</li>
+        <li>全国计算机等级考试二级</li>
+        <li>赛诺菲 D.I.V.E. 菲凡极客 NextGen 奖学金及实习直通资格</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>项目与实践</h2>
+      <div class="item">
+        <div class="row"><span>云遮挡场景下的遥感图像融合研究（课题组方向）</span></div>
+        <ul>
+          <li>围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。</li>
+          <li>使用 Python、PyTorch 进行实验复现、指标对比与失败案例分析。</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row"><span>校园失物招领平台（后端负责人）</span></div>
+        <ul>
+          <li>基于 Java 8、Servlet、JSP、MySQL、Tomcat 完成后端开发。</li>
+          <li>负责数据库表结构设计与物品智能匹配功能实现。</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row"><span>赛诺菲 D.I.V.E. 菲凡极客项目</span></div>
+        <ul>
+          <li>参与 3 个月项目制实践，完成课题汇报材料制作并担任结项答辩主讲。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>专业技能</h2>
+      <ul>
+        <li>编程语言：Python、Java、C / C++、JavaScript。</li>
+        <li>工具与环境：Git、Linux、MySQL、LaTeX。</li>
+      </ul>
+    </section>
+    <div class="note">Demo 页面 · 联系方式与项目表述可按需修改</div>
+  </main>
+</body>
+</html>
