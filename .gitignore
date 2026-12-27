@@ -1,3 +1,5 @@
 resume-demo.zip
 site/*.zip
 /index.html
+.dev.vars
+.wrangler/

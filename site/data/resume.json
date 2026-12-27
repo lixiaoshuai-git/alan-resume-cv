@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "common": {
+    "email": "alan.yuan@foxmail.com",
+    "githubText": "github.com/lixiaoshuai-git",
+    "githubUrl": "https://github.com/lixiaoshuai-git"
+  },
+  "zh": {
+    "name": "苑泽宇",
+    "nameSub": "Alan Yuan",
+    "sections": [
+      {
+        "id": "education",
+        "type": "education",
+        "title": "教育背景",
+        "items": [
+          {
+            "title": "四川大学",
+            "subtitle": "计算机学院 · 软件工程（本科）",
+            "side": "成都",
+            "stack": [],
+            "bullets": [
+              "2024 级本科生",
+              "英语成绩：CET-4 530，CET-6 591"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "projects",
+        "type": "projects",
+        "title": "项目与实践",
+        "items": [
+          {
+            "title": "云遮挡场景下的遥感图像融合研究",
+            "subtitle": "",
+            "side": "课题组方向",
+            "stack": [
+              "Python",
+              "PyTorch",
+              "光学-SAR 多模态分割"
+            ],
+            "bullets": [
+              "围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。",
+              "完成实验指标对比与失败案例分析。"
+            ]
+          },
+          {
+            "title": "校园失物招领平台",
+            "subtitle": "",
+            "side": "后端负责人",
+            "stack": [
+              "Java 8",
+              "Servlet",
+              "JSP",
+              "MySQL",
+              "Tomcat"
+            ],
+            "bullets": [
+              "完成后端功能的开发与实现。",
+              "负责数据库表结构设计与物品智能匹配功能实现。"
+            ]
+          },
+          {
+            "title": "赛诺菲 D.I.V.E. 菲凡极客项目",
+            "subtitle": "",
+            "side": "3 个月项目制实践",
+            "stack": [],
+            "bullets": [
+              "完成课题汇报材料制作，并担任结项答辩主讲。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "honors",
+        "type": "honors",
+        "title": "荣誉与奖励",
+        "items": [
+          {
+            "text": "国家奖学金"
+          },
+          {
+            "text": "全国计算机等级考试二级"
+          },
+          {
+            "text": "全国大学生数学竞赛（非数学 A 类）省级三等奖"
+          },
+          {
+            "text": "赛诺菲 D.I.V.E. 菲凡极客 NextGen 奖学金及实习直通资格"
+          }
+        ]
+      },
+      {
+        "id": "skills",
+        "type": "skills",
+        "title": "专业技能",
+        "rows": [
+          {
+            "key": "编程语言",
+            "values": [
+              "Python",
+              "Java",
+              "C / C++",
+              "JavaScript"
+            ]
+          },
+          {
+            "key": "工具与环境",
+            "values": [
+              "Git",
+              "Linux",
+              "MySQL",
+              "LaTeX"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "name": "Alan Yuan",
+    "nameSub": "苑泽宇",
+    "sections": [
+      {
+        "id": "education",
+        "type": "education",
+        "title": "Education",
+        "items": [
+          {
+            "title": "Sichuan University",
+            "subtitle": "College of Computer Science · Software Engineering",
+            "side": "Chengdu, China",
+            "stack": [],
+            "bullets": [
+              "Undergraduate student, 2024 intake",
+              "English: CET-4 530, CET-6 591"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "projects",
+        "type": "projects",
+        "title": "Projects & Experience",
+        "items": [
+          {
+            "title": "Remote Sensing Image Fusion under Cloud Occlusion",
+            "subtitle": "",
+            "side": "Research Group",
+            "stack": [
+              "Python",
+              "PyTorch",
+              "Optical–SAR Multimodal Segmentation"
+            ],
+            "bullets": [
+              "Conducted segmentation experiments under optical–SAR modality absence and cloud occlusion, reproducing methods such as EarthMiss and MetaRS.",
+              "Performed metric comparisons and failure case analysis."
+            ]
+          },
+          {
+            "title": "Campus Lost-and-Found Platform",
+            "subtitle": "",
+            "side": "Backend Lead",
+            "stack": [
+              "Java 8",
+              "Servlet",
+              "JSP",
+              "MySQL",
+              "Tomcat"
+            ],
+            "bullets": [
+              "Developed and implemented backend features.",
+              "Designed the database schema and implemented intelligent item-matching features."
+            ]
+          },
+          {
+            "title": "Sanofi D.I.V.E. Program",
+            "subtitle": "",
+            "side": "3-month Project-based Program",
+            "stack": [],
+            "bullets": [
+              "Produced presentation materials and served as lead presenter for the final defense."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "honors",
+        "type": "honors",
+        "title": "Honors & Awards",
+        "items": [
+          {
+            "text": "National Scholarship"
+          },
+          {
+            "text": "National Computer Rank Examination (NCRE), Level 2"
+          },
+          {
+            "text": "Chinese Mathematics Competitions (Non-Math Category A), Provincial Third Prize"
+          },
+          {
+            "text": "Sanofi D.I.V.E. NextGen Scholarship & Internship Fast-Track Eligibility"
+          }
+        ]
+      },
+      {
+        "id": "skills",
+        "type": "skills",
+        "title": "Skills",
+        "rows": [
+          {
+            "key": "Languages",
+            "values": [
+              "Python",
+              "Java",
+              "C / C++",
+              "JavaScript"
+            ]
+          },
+          {
+            "key": "Tools & Environment",
+            "values": [
+              "Git",
+              "Linux",
+              "MySQL",
+              "LaTeX"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>苑泽宇 · Alan Yuan</title>
-<meta name="description" content="苑泽宇（Alan Yuan）—— 四川大学软件工程本科，个人在线简历。" />
+<meta name="description" content="苑泽宇（Alan Yuan）—— 四川大学软件工程本科，中英双语个人在线简历。" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;650&display=swap" media="print" onload="this.media='all'" />
@@ -27,122 +27,59 @@
     --muted: #737370;
     --faint: #a1a1aa;
     --line: #ecece8;
-    --hairline: #f2f2ef;
-    --code-bg: rgba(24, 24, 27, 0.05);
+    --code-bg: rgba(24, 24, 27, 0.04);
     --btn-border: rgba(24, 24, 27, 0.12);
     --btn-hover: rgba(24, 24, 27, 0.04);
     --link-underline: rgba(24, 24, 27, 0.24);
     --shadow-dot: #c8c8c2;
     color-scheme: light;
   }
-
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #111113;
-      --ink: #f4f4f5;
-      --ink-body: #d4d4d8;
-      --muted: #a1a1aa;
-      --faint: #71717a;
-      --line: #27272a;
-      --hairline: #1f1f22;
-      --code-bg: rgba(255, 255, 255, 0.07);
-      --btn-border: rgba(255, 255, 255, 0.14);
-      --btn-hover: rgba(255, 255, 255, 0.06);
-      --link-underline: rgba(244, 244, 245, 0.3);
-      --shadow-dot: #52525b;
+      --bg: #111113; --ink: #f4f4f5; --ink-body: #d4d4d8; --muted: #a1a1aa; --faint: #71717a;
+      --line: #27272a; --code-bg: rgba(255,255,255,0.04); --btn-border: rgba(255,255,255,0.14);
+      --btn-hover: rgba(255,255,255,0.06); --link-underline: rgba(244,244,245,0.3); --shadow-dot: #52525b;
       color-scheme: dark;
     }
   }
-
   html[data-theme="dark"] {
-    --bg: #111113;
-    --ink: #f4f4f5;
-    --ink-body: #d4d4d8;
-    --muted: #a1a1aa;
-    --faint: #71717a;
-    --line: #27272a;
-    --hairline: #1f1f22;
-    --code-bg: rgba(255, 255, 255, 0.07);
-    --btn-border: rgba(255, 255, 255, 0.14);
-    --btn-hover: rgba(255, 255, 255, 0.06);
-    --link-underline: rgba(244, 244, 245, 0.3);
-    --shadow-dot: #52525b;
+    --bg: #111113; --ink: #f4f4f5; --ink-body: #d4d4d8; --muted: #a1a1aa; --faint: #71717a;
+    --line: #27272a; --code-bg: rgba(255,255,255,0.04); --btn-border: rgba(255,255,255,0.14);
+    --btn-hover: rgba(255,255,255,0.06); --link-underline: rgba(244,244,245,0.3); --shadow-dot: #52525b;
     color-scheme: dark;
   }
 
   * { box-sizing: border-box; }
-
-  html {
-    background: var(--bg);
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    text-rendering: optimizeLegibility;
-  }
-
+  html { background: var(--bg); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
   body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink-body);
+    margin: 0; background: var(--bg); color: var(--ink-body);
     font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-    font-size: 14.5px;
-    line-height: 1.75;
-    transition: background-color 0.2s ease, color 0.2s ease;
+    font-size: 14.5px; line-height: 1.75; transition: background-color 0.2s ease, color 0.2s ease;
   }
+  a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--link-underline); text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-color 0.15s ease; }
+  a:hover { text-decoration-color: currentColor; }
 
-  ::selection { background: rgba(24, 24, 27, 0.1); }
-  html[data-theme="dark"] ::selection { background: rgba(255, 255, 255, 0.16); }
+  .wrap { position: relative; max-width: 680px; margin: 0 auto; padding: 56px 28px 60px; }
 
-  a {
-    color: var(--ink);
-    text-decoration: underline;
-    text-decoration-color: var(--link-underline);
-    text-decoration-thickness: 1px;
-    text-underline-offset: 4px;
-    transition: color 0.15s ease, text-decoration-color 0.15s ease;
-  }
-  a:hover {
-    text-decoration-color: currentColor;
-  }
-
-  .wrap {
-    position: relative;
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 56px 28px 60px;
-  }
-
-  /* Top utility bar */
-  .topbar {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 36px;
-  }
+  .topbar { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 36px; flex-wrap: wrap; }
+  .topbar .right-btns { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
   .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    height: 32px;
-    padding: 0 11px;
-    border: 1px solid var(--btn-border);
-    border-radius: 7px;
-    background: transparent;
-    color: var(--muted);
-    font-family: inherit;
-    font-size: 12.5px;
-    font-weight: 450;
-    line-height: 1;
-    cursor: pointer;
-    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    height: 32px; padding: 0 11px; border: 1px solid var(--btn-border); border-radius: 7px;
+    background: transparent; color: var(--muted); font-family: inherit; font-size: 12.5px; font-weight: 450;
+    line-height: 1; cursor: pointer; transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
   }
-  .btn:hover {
-    color: var(--ink);
-    background: var(--btn-hover);
-  }
+  .btn:hover { color: var(--ink); background: var(--btn-hover); }
+  .btn:disabled { opacity: 0.55; cursor: default; }
   .btn.icon-only { width: 32px; padding: 0; }
   .btn svg { width: 14px; height: 14px; stroke-width: 1.6; }
+  .btn-primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .btn-primary:hover { background: var(--ink); color: var(--bg); opacity: 0.88; }
+  .btn-sm { height: 28px; padding: 0 9px; font-size: 12px; }
+
+  .lang-switch { display: inline-flex; border: 1px solid var(--btn-border); border-radius: 7px; overflow: hidden; height: 32px; }
+  .lang-switch button { border: none; background: transparent; color: var(--muted); font-family: inherit; font-size: 12.5px; padding: 0 10px; cursor: pointer; transition: background-color 0.15s, color 0.15s; }
+  .lang-switch button.active { background: var(--ink); color: var(--bg); }
 
   .theme-icon-sun { display: none; }
   .theme-icon-moon { display: inline; }
@@ -153,280 +90,121 @@
     :root:not([data-theme="light"]) .theme-icon-moon { display: none; }
   }
 
-  /* Identity */
-  .hero {
-    padding-bottom: 36px;
-    border-bottom: 1px solid var(--line);
-  }
-  .name-line {
-    display: flex;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 6px 14px;
-    margin: 0;
-  }
-  h1 {
-    margin: 0;
-    font-size: 34px;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    line-height: 1.2;
-    color: var(--ink);
-  }
-  .name-en {
-    font-size: 18px;
-    font-weight: 400;
-    letter-spacing: -0.01em;
-    color: var(--muted);
-  }
-  .contacts {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px 24px;
-    margin-top: 16px;
-    font-size: 13.5px;
-  }
-  .contact-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    color: var(--ink-body);
-    text-decoration: none;
-    border-bottom: none;
-  }
-  .contact-link span {
-    text-decoration: underline;
-    text-decoration-color: var(--link-underline);
-    text-underline-offset: 4px;
-  }
+  .hero { padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+  .name-line { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 14px; margin: 0; }
+  h1 { margin: 0; font-size: 34px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; color: var(--ink); }
+  .name-en { font-size: 18px; font-weight: 400; letter-spacing: -0.01em; color: var(--muted); }
+  .contacts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; margin-top: 16px; font-size: 13.5px; }
+  .contact-link { display: inline-flex; align-items: center; gap: 7px; color: var(--ink-body); text-decoration: none; }
+  .contact-link span { text-decoration: underline; text-decoration-color: var(--link-underline); text-underline-offset: 4px; }
   .contact-link:hover span { text-decoration-color: currentColor; }
-  .contact-link svg {
-    width: 14px;
-    height: 14px;
-    stroke-width: 1.6;
-    color: var(--muted);
-    flex-shrink: 0;
-  }
+  .contact-link svg { width: 14px; height: 14px; stroke-width: 1.6; color: var(--muted); flex-shrink: 0; }
 
-  /* Sections */
-  section {
-    margin-top: 44px;
-  }
-  h2 {
-    margin: 0 0 16px;
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0.03em;
-    color: var(--muted);
-  }
-
-  /* Education */
+  section { margin-top: 44px; }
+  h2 { margin: 0 0 16px; font-size: 13px; font-weight: 500; letter-spacing: 0.03em; color: var(--muted); }
   .item + .item { margin-top: 24px; }
-  .item-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .item-title {
-    margin: 0;
-    font-size: 15.5px;
-    font-weight: 600;
-    letter-spacing: -0.005em;
-    color: var(--ink);
-    line-height: 1.5;
-  }
-  .item-title .role-inline {
-    font-weight: 400;
-    color: var(--ink-body);
-    font-size: 14px;
-  }
-  .item-side {
-    font-size: 12.5px;
-    color: var(--muted);
-    font-weight: 400;
-    white-space: nowrap;
-  }
-  .stack {
-    margin-top: 4px;
-    font-size: 12.5px;
-    color: var(--muted);
-    letter-spacing: 0.01em;
-    font-variant-numeric: tabular-nums;
-  }
-  .stack .sep { margin: 0 7px; color: var(--faint); }
+  .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; flex-wrap: wrap; }
+  .item-title { margin: 0; font-size: 15.5px; font-weight: 600; letter-spacing: -0.005em; color: var(--ink); line-height: 1.5; }
+  .item-title .role-inline { font-weight: 400; color: var(--ink-body); font-size: 14px; }
+  .item-side { font-size: 12.5px; color: var(--muted); font-weight: 400; white-space: nowrap; margin-left: auto; }
+  .stack { margin-top: 4px; font-size: 12.5px; color: var(--muted); letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
+  .stack .sep { margin: 0 2px; color: var(--faint); }
 
-  ul.bullets {
-    list-style: none;
-    margin: 8px 0 0;
-    padding: 0;
-  }
-  ul.bullets li {
-    position: relative;
-    padding-left: 15px;
-    margin: 0;
-    font-size: 14px;
-    line-height: 1.8;
-    color: var(--ink-body);
-  }
+  ul.bullets { list-style: none; margin: 8px 0 0; padding: 0; }
+  ul.bullets li { position: relative; padding-left: 15px; margin: 0; font-size: 14px; line-height: 1.8; color: var(--ink-body); }
   ul.bullets li + li { margin-top: 5px; }
-  ul.bullets li::before {
-    content: "";
-    position: absolute;
-    left: 1px;
-    top: 0.78em;
-    width: 3.5px;
-    height: 3.5px;
-    border-radius: 50%;
-    background: var(--shadow-dot);
-  }
+  ul.bullets li::before { content: ""; position: absolute; left: 1px; top: 0.78em; width: 3.5px; height: 3.5px; border-radius: 50%; background: var(--shadow-dot); }
 
-  .keep { white-space: nowrap; }
-  .skill-val .sep { margin: 0 8px; color: var(--faint); }
-
-  /* Education plain lines */
-  .edu-lines {
-    margin: 10px 0 0;
-    padding: 0;
-    font-size: 14px;
-    color: var(--ink-body);
-  }
+  .edu-lines { margin: 8px 0 0; padding: 0; font-size: 14px; color: var(--ink-body); }
   .edu-lines p { margin: 0; }
   .edu-lines p + p { margin-top: 4px; }
-  .score {
-    font-variant-numeric: tabular-nums;
-    font-weight: 500;
-    color: var(--ink);
-  }
 
-  /* Honors */
-  .honors {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px 36px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-  }
-  .honors li {
-    text-wrap: pretty;
-    position: relative;
-    padding-left: 15px;
-    font-size: 14px;
-    line-height: 1.7;
-    color: var(--ink-body);
-  }
-  .honors li::before {
-    content: "";
-    position: absolute;
-    left: 1px;
-    top: 0.75em;
-    width: 3.5px;
-    height: 3.5px;
-    border-radius: 50%;
-    background: var(--shadow-dot);
-  }
+  .honors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 36px; list-style: none; margin: 0; padding: 0; }
+  .honors li { text-wrap: pretty; position: relative; padding-left: 15px; font-size: 14px; line-height: 1.7; color: var(--ink-body); }
+  .honors li::before { content: ""; position: absolute; left: 1px; top: 0.75em; width: 3.5px; height: 3.5px; border-radius: 50%; background: var(--shadow-dot); }
 
-  /* Skills */
-  .skills {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin: 0;
-  }
-  .skill-row {
-    display: grid;
-    grid-template-columns: 84px 1fr;
-    gap: 12px;
-    align-items: baseline;
-  }
-  .skill-key {
-    font-size: 13px;
-    color: var(--muted);
-  }
-  .skill-val {
-    font-size: 14px;
-    color: var(--ink-body);
-  }
-  .skill-val .sep { margin: 0 8px; color: var(--faint); }
+  .skills { display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 22px; row-gap: 10px; margin: 0; }
+  .skill-row { display: contents; }
+  .skill-key { align-self: baseline; }
+  .skill-key { font-size: 13px; color: var(--muted); }
+  .skill-val { font-size: 14px; color: var(--ink-body); min-width: 0; }
+  .skill-val .sep { margin: 0 2px; color: var(--faint); }
+  .keep { white-space: nowrap; }
 
-  /* Footer */
-  footer {
-    margin-top: 64px;
-    padding-top: 20px;
-    border-top: 1px solid var(--line);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    font-size: 12.5px;
-    color: var(--faint);
-  }
-  footer a {
-    color: var(--muted);
-    text-decoration: none;
-    font-size: 12.5px;
-  }
+  footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 12.5px; color: var(--faint); }
+  footer a { color: var(--muted); text-decoration: none; font-size: 12.5px; }
   footer a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
 
-  /* Subtle entrance */
-  @keyframes rise {
-    from { opacity: 0; transform: translateY(6px); }
-    to { opacity: 1; transform: translateY(0); }
+  /* Banners, editor & modals */
+  .banner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 10px 13px; border: 1px solid var(--btn-border); border-radius: 9px; font-size: 12.5px; color: var(--ink-body); margin-bottom: 22px; background: var(--btn-hover); }
+  .edit-tabs { display: flex; gap: 6px; margin-bottom: 16px; flex-wrap: wrap; align-items: center; }
+  .edit-card { border: 1px solid var(--btn-border); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+  .edit-card-title { font-size: 13.5px; font-weight: 600; color: var(--ink); margin: 0 0 12px; }
+  .edit-item { border: 1px solid var(--line); border-radius: 10px; padding: 13px; margin-bottom: 12px; }
+  .edit-item-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 12px; color: var(--muted); }
+  .field { margin-bottom: 11px; }
+  .field:last-child { margin-bottom: 0; }
+  .edit-card > .grid-2:last-child { margin-bottom: 0; }
+  .edit-label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .input, .textarea {
+    width: 100%; font-family: inherit; font-size: 13.5px; line-height: 1.6; color: var(--ink);
+    background: var(--bg); border: 1px solid var(--btn-border); border-radius: 7px; padding: 7px 10px; transition: border-color 0.15s;
   }
-  .hero, section, footer {
-    animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-  }
-  section:nth-of-type(1) { animation-delay: 0.04s; }
-  section:nth-of-type(2) { animation-delay: 0.08s; }
-  section:nth-of-type(3) { animation-delay: 0.12s; }
-  section:nth-of-type(4) { animation-delay: 0.16s; }
+  .input:focus, .textarea:focus { outline: none; border-color: var(--ink); }
+  .textarea { resize: vertical; min-height: 72px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; row-gap: 11px; margin-bottom: 11px; }
+  .grid-2 .field { margin-bottom: 0 !important; }
+  .mini-btn { font-size: 12px; padding: 2px 7px; background: transparent; border: none; color: var(--muted); cursor: pointer; border-radius: 4px; font-family: inherit; }
+  .mini-btn:hover { color: var(--ink); background: var(--btn-hover); }
+  .btn-dashed { width: 100%; border: 1px dashed var(--btn-border); background: transparent; color: var(--muted); border-radius: 8px; padding: 8px; font-size: 13px; cursor: pointer; font-family: inherit; }
+  .btn-dashed:hover { border-color: var(--ink); color: var(--ink); background: var(--btn-hover); }
+  .sticky-actions { position: sticky; bottom: 14px; z-index: 20; margin-top: 20px; background: var(--bg); border: 1px solid var(--btn-border); border-radius: 12px; padding: 10px 12px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; box-shadow: 0 6px 28px rgba(0,0,0,0.06); }
+  .sticky-actions .group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .dirty-dot { font-weight: 600; color: var(--ink); }
+  .err-text { color: #b91c1c; font-size: 12.5px; margin-top: 8px; }
+  html[data-theme="dark"] .err-text { color: #fca5a5; }
 
-  @media (prefers-reduced-motion: reduce) {
-    .hero, section, footer { animation: none; }
-  }
+  .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.34); backdrop-filter: blur(3px); z-index: 100; display: flex; align-items: center; justify-content: center; padding: 18px; }
+  .modal { background: var(--bg); color: var(--ink-body); border: 1px solid var(--btn-border); border-radius: 14px; max-width: 400px; width: 100%; padding: 22px; box-shadow: 0 18px 50px rgba(0,0,0,0.16); max-height: 85vh; overflow-y: auto; }
+  .modal-wide { max-width: 560px; }
+  .modal h3 { margin: 0 0 6px; font-size: 16px; color: var(--ink); }
+  .modal p.sub { margin: 0 0 16px; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+  .hist-row { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 13px; gap: 10px; }
+  .hist-tag { font-size: 11px; color: var(--muted); border: 1px solid var(--btn-border); padding: 0 6px; border-radius: 4px; margin-left: 6px; }
+
+  .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 999px; font-size: 13px; z-index: 200; box-shadow: 0 6px 20px rgba(0,0,0,0.15); white-space: nowrap; max-width: 92vw; overflow: hidden; text-overflow: ellipsis; }
+
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  .anim-in { animation: rise 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  @media (prefers-reduced-motion: reduce) { .anim-in { animation: none; } }
 
   @media (max-width: 640px) {
-    .wrap { padding: 32px 22px 44px; max-width: 100%; }
-    .topbar { margin-bottom: 24px; }
+    .wrap { padding: 30px 20px 44px; max-width: 100%; }
+    .topbar { margin-bottom: 24px; gap: 8px; }
+    .topbar .right-btns { gap: 6px; }
+    .btn { padding: 0 9px; }
     h1 { font-size: 28px; }
     .name-en { font-size: 16px; }
     .hero { padding-bottom: 24px; }
     section { margin-top: 36px; }
     h2 { margin-bottom: 14px; }
     .honors { grid-template-columns: 1fr; gap: 10px; }
-    .item-head { flex-wrap: nowrap; align-items: baseline; gap: 10px; }
+    .item-head { flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
     .item-side { width: auto; flex-shrink: 0; font-size: 12px; }
-    .skill-row { grid-template-columns: 72px 1fr; gap: 10px; }
+    .skills { column-gap: 14px; }
+    .grid-2 { grid-template-columns: 1fr; }
+    .edit-card { padding: 13px; }
   }
 
   @media print {
-    :root, html, body {
-      background: #fff !important;
-      color: #111 !important;
-    }
-    body {
-      font-size: 11.5pt;
-      line-height: 1.55;
-    }
-    .wrap {
-      max-width: none;
-      padding: 0;
-      margin: 0;
-    }
-    .topbar { display: none !important; }
-    footer { display: none !important; }
-    .hero, section {
-      animation: none !important;
-      opacity: 1 !important;
-      transform: none !important;
-    }
-    .hero {
-      padding-bottom: 12pt;
-      border-bottom: 1px solid #ccc;
-    }
+    :root, html, body { background: #fff !important; color: #111 !important; }
+    body { font-size: 11.5pt; line-height: 1.55; }
+    .wrap { max-width: none; padding: 0; margin: 0; }
+    .topbar, footer, .banner, #editor-root, .sticky-actions, .modal-backdrop, .toast { display: none !important; }
+    #view-root { display: block !important; }
+    .anim-in { animation: none !important; opacity: 1 !important; transform: none !important; }
+    .hero { padding-bottom: 12pt; border-bottom: 1px solid #ccc; }
     h1 { font-size: 22pt; color: #000; }
     .name-en { font-size: 12pt; color: #444; }
     .contacts { margin-top: 8pt; gap: 6pt 18pt; font-size: 9.5pt; }
@@ -445,7 +223,7 @@
     .edu-lines { margin-top: 4pt; font-size: 10pt; }
     .honors { gap: 4pt 24pt; }
     .honors li { font-size: 10pt; color: #222; }
-    .skill-row { gap: 10pt; }
+    .skills { column-gap: 18pt; }
     .skill-key, .skill-val { font-size: 10pt; color: #222; }
     a { color: #111; text-decoration-color: #999; }
     @page { size: A4; margin: 14mm 16mm; }
@@ -455,131 +233,735 @@
 <body>
   <div class="wrap">
     <div class="topbar">
-      <button class="btn icon-only" id="themeBtn" type="button" aria-label="切换深浅色模式" title="切换深浅色模式">
-        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-      </button>
-      <button class="btn" type="button" onclick="window.print()">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-        保存 PDF
-      </button>
+      <div class="lang-switch" role="group" aria-label="语言切换 / Language">
+        <button type="button" data-lang="zh" id="langZh">中</button>
+        <button type="button" data-lang="en" id="langEn">EN</button>
+      </div>
+      <div class="right-btns">
+        <button class="btn icon-only" id="themeBtn" type="button" aria-label="切换深浅色" title="切换深浅色">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <button class="btn" id="editBtn" type="button">编辑</button>
+        <button class="btn" id="printBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          <span id="printLabel">保存 PDF</span>
+        </button>
+      </div>
     </div>
 
-    <header class="hero">
-      <div class="name-line">
-        <h1>苑泽宇</h1>
-        <span class="name-en">Alan Yuan</span>
-      </div>
-      <div class="contacts">
-        <a class="contact-link" href="mailto:alan.yuan@foxmail.com">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          <span>alan.yuan@foxmail.com</span>
-        </a>
-        <a class="contact-link" href="https://github.com/lixiaoshuai-git" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-          <span>github.com/lixiaoshuai-git</span>
-        </a>
-      </div>
-    </header>
+    <div id="banner-slot"></div>
 
     <main>
-      <section id="education">
-        <h2>教育背景</h2>
-        <div class="item">
-          <div class="item-head">
-            <h3 class="item-title">四川大学 <span class="role-inline">· 计算机学院 · 软件工程（本科）</span></h3>
-            <span class="item-side">成都</span>
-          </div>
-          <div class="edu-lines">
-            <p>2024 级本科生</p>
-            <p>英语成绩：CET-4 <span class="score">530</span>，CET-6 <span class="score">591</span></p>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects">
-        <h2>项目与实践</h2>
-
-        <div class="item">
-          <div class="item-head">
-            <h3 class="item-title">云遮挡场景下的遥感图像融合研究</h3>
-            <span class="item-side">课题组方向</span>
-          </div>
-          <div class="stack">Python<span class="sep">·</span>PyTorch<span class="sep">·</span>光学-SAR 多模态分割</div>
-          <ul class="bullets">
-            <li>围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。</li>
-            <li>完成实验指标对比与失败案例分析。</li>
-          </ul>
-        </div>
-
-        <div class="item">
-          <div class="item-head">
-            <h3 class="item-title">校园失物招领平台</h3>
-            <span class="item-side">后端负责人</span>
-          </div>
-          <div class="stack">Java 8<span class="sep">·</span>Servlet<span class="sep">·</span>JSP<span class="sep">·</span>MySQL<span class="sep">·</span>Tomcat</div>
-          <ul class="bullets">
-            <li>完成后端功能的开发与实现。</li>
-            <li>负责数据库表结构设计与物品智能匹配功能实现。</li>
-          </ul>
-        </div>
-
-        <div class="item">
-          <div class="item-head">
-            <h3 class="item-title">赛诺菲 D.I.V.E. 菲凡极客项目</h3>
-            <span class="item-side">3 个月项目制实践</span>
-          </div>
-          <ul class="bullets">
-            <li>完成课题汇报材料制作，并担任结项答辩主讲。</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="honors">
-        <h2>荣誉与奖励</h2>
-        <ul class="honors">
-          <li>国家奖学金</li>
-          <li>全国计算机等级考试二级</li>
-          <li>全国大学生数学竞赛<span class="keep">（非数学 A 类）</span><span class="keep">省级三等奖</span></li>
-          <li>赛诺菲 D.I.V.E. 菲凡极客 NextGen <span class="keep">奖学金及实习直通资格</span></li>
-        </ul>
-      </section>
-
-      <section id="skills">
-        <h2>专业技能</h2>
-        <div class="skills">
-          <div class="skill-row">
-            <span class="skill-key">编程语言</span>
-            <span class="skill-val"><span class="keep">Python</span><span class="sep">·</span><span class="keep">Java</span><span class="sep">·</span><span class="keep">C / C++</span><span class="sep">·</span><span class="keep">JavaScript</span></span>
-          </div>
-          <div class="skill-row">
-            <span class="skill-key">工具与环境</span>
-            <span class="skill-val"><span class="keep">Git</span><span class="sep">·</span><span class="keep">Linux</span><span class="sep">·</span><span class="keep">MySQL</span><span class="sep">·</span><span class="keep">LaTeX</span></span>
-          </div>
-        </div>
-      </section>
+      <div id="view-root"><header class="hero anim-in">
+      <div class="name-line"><h1>苑泽宇</h1><span class="name-en">Alan Yuan</span></div>
+      <div class="contacts">
+        <a class="contact-link" href="mailto:alan.yuan@foxmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>alan.yuan@foxmail.com</span></a>
+        <a class="contact-link" href="https://github.com/lixiaoshuai-git" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span>github.com/lixiaoshuai-git</span></a>
+      </div>
+    </header>
+<section><h2>教育背景</h2>
+<div class="item"><div class="item-head"><h3 class="item-title">四川大学 <span class="role-inline">· 计算机学院 · 软件工程（本科）</span></h3>
+<span class="item-side">成都</span>
+</div>
+<div class="edu-lines"><p>2024 级本科生</p><p>英语成绩：CET-4 530，CET-6 591</p></div>
+</div>
+</section>
+<section><h2>项目与实践</h2>
+<div class="item"><div class="item-head"><h3 class="item-title">云遮挡场景下的遥感图像融合研究</h3>
+<span class="item-side">课题组方向</span>
+</div>
+<div class="stack">Python<span class="sep">·</span>PyTorch<span class="sep">·</span>光学-SAR 多模态分割</div>
+<ul class="bullets"><li>围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。</li><li>完成实验指标对比与失败案例分析。</li></ul>
+</div>
+<div class="item"><div class="item-head"><h3 class="item-title">校园失物招领平台</h3>
+<span class="item-side">后端负责人</span>
+</div>
+<div class="stack">Java 8<span class="sep">·</span>Servlet<span class="sep">·</span>JSP<span class="sep">·</span>MySQL<span class="sep">·</span>Tomcat</div>
+<ul class="bullets"><li>完成后端功能的开发与实现。</li><li>负责数据库表结构设计与物品智能匹配功能实现。</li></ul>
+</div>
+<div class="item"><div class="item-head"><h3 class="item-title">赛诺菲 D.I.V.E. 菲凡极客项目</h3>
+<span class="item-side">3 个月项目制实践</span>
+</div>
+<ul class="bullets"><li>完成课题汇报材料制作，并担任结项答辩主讲。</li></ul>
+</div>
+</section>
+<section><h2>荣誉与奖励</h2>
+<ul class="honors"><li>国家奖学金</li><li>全国计算机等级考试二级</li><li>全国大学生数学竞赛（非数学 A 类）省级三等奖</li><li>赛诺菲 D.I.V.E. 菲凡极客 NextGen 奖学金及实习直通资格</li></ul>
+</section>
+<section><h2>专业技能</h2>
+<div class="skills"><div class="skill-row"><span class="skill-key">编程语言</span><span class="skill-val"><span class="keep">Python</span> <span class="sep">·</span> <span class="keep">Java</span> <span class="sep">·</span> <span class="keep">C / C++</span> <span class="sep">·</span> <span class="keep">JavaScript</span></span></div><div class="skill-row"><span class="skill-key">工具与环境</span><span class="skill-val"><span class="keep">Git</span> <span class="sep">·</span> <span class="keep">Linux</span> <span class="sep">·</span> <span class="keep">MySQL</span> <span class="sep">·</span> <span class="keep">LaTeX</span></span></div></div>
+</section>
+      </div>
+      <div id="editor-root" style="display:none;"></div>
     </main>
 
     <footer>
-      <span>苑泽宇 · Alan Yuan</span>
-      <a href="https://github.com/lixiaoshuai-git" target="_blank" rel="noopener">GitHub ↗</a>
+      <span id="footerName">苑泽宇 · Alan Yuan</span>
+      <a id="footerLink" href="https://github.com/lixiaoshuai-git" target="_blank" rel="noopener">GitHub ↗</a>
     </footer>
   </div>
 
+  <div id="modal-slot"></div>
+  <div id="toast-slot"></div>
+  <script type="application/json" id="seed-data">{"schemaVersion": 1, "common": {"email": "alan.yuan@foxmail.com", "githubText": "github.com/lixiaoshuai-git", "githubUrl": "https://github.com/lixiaoshuai-git"}, "zh": {"name": "苑泽宇", "nameSub": "Alan Yuan", "sections": [{"id": "education", "type": "education", "title": "教育背景", "items": [{"title": "四川大学", "subtitle": "计算机学院 · 软件工程（本科）", "side": "成都", "stack": [], "bullets": ["2024 级本科生", "英语成绩：CET-4 530，CET-6 591"]}]}, {"id": "projects", "type": "projects", "title": "项目与实践", "items": [{"title": "云遮挡场景下的遥感图像融合研究", "subtitle": "", "side": "课题组方向", "stack": ["Python", "PyTorch", "光学-SAR 多模态分割"], "bullets": ["围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。", "完成实验指标对比与失败案例分析。"]}, {"title": "校园失物招领平台", "subtitle": "", "side": "后端负责人", "stack": ["Java 8", "Servlet", "JSP", "MySQL", "Tomcat"], "bullets": ["完成后端功能的开发与实现。", "负责数据库表结构设计与物品智能匹配功能实现。"]}, {"title": "赛诺菲 D.I.V.E. 菲凡极客项目", "subtitle": "", "side": "3 个月项目制实践", "stack": [], "bullets": ["完成课题汇报材料制作，并担任结项答辩主讲。"]}]}, {"id": "honors", "type": "honors", "title": "荣誉与奖励", "items": [{"text": "国家奖学金"}, {"text": "全国计算机等级考试二级"}, {"text": "全国大学生数学竞赛（非数学 A 类）省级三等奖"}, {"text": "赛诺菲 D.I.V.E. 菲凡极客 NextGen 奖学金及实习直通资格"}]}, {"id": "skills", "type": "skills", "title": "专业技能", "rows": [{"key": "编程语言", "values": ["Python", "Java", "C / C++", "JavaScript"]}, {"key": "工具与环境", "values": ["Git", "Linux", "MySQL", "LaTeX"]}]}]}, "en": {"name": "Alan Yuan", "nameSub": "苑泽宇", "sections": [{"id": "education", "type": "education", "title": "Education", "items": [{"title": "Sichuan University", "subtitle": "College of Computer Science · Software Engineering", "side": "Chengdu, China", "stack": [], "bullets": ["Undergraduate student, 2024 intake", "English: CET-4 530, CET-6 591"]}]}, {"id": "projects", "type": "projects", "title": "Projects & Experience", "items": [{"title": "Remote Sensing Image Fusion under Cloud Occlusion", "subtitle": "", "side": "Research Group", "stack": ["Python", "PyTorch", "Optical–SAR Multimodal Segmentation"], "bullets": ["Conducted segmentation experiments under optical–SAR modality absence and cloud occlusion, reproducing methods such as EarthMiss and MetaRS.", "Performed metric comparisons and failure case analysis."]}, {"title": "Campus Lost-and-Found Platform", "subtitle": "", "side": "Backend Lead", "stack": ["Java 8", "Servlet", "JSP", "MySQL", "Tomcat"], "bullets": ["Developed and implemented backend features.", "Designed the database schema and implemented intelligent item-matching features."]}, {"title": "Sanofi D.I.V.E. Program", "subtitle": "", "side": "3-month Project-based Program", "stack": [], "bullets": ["Produced presentation materials and served as lead presenter for the final defense."]}]}, {"id": "honors", "type": "honors", "title": "Honors & Awards", "items": [{"text": "National Scholarship"}, {"text": "National Computer Rank Examination (NCRE), Level 2"}, {"text": "Chinese Mathematics Competitions (Non-Math Category A), Provincial Third Prize"}, {"text": "Sanofi D.I.V.E. NextGen Scholarship & Internship Fast-Track Eligibility"}]}, {"id": "skills", "type": "skills", "title": "Skills", "rows": [{"key": "Languages", "values": ["Python", "Java", "C / C++", "JavaScript"]}, {"key": "Tools & Environment", "values": ["Git", "Linux", "MySQL", "LaTeX"]}]}]}}</script>
+
 <script>
-  (function () {
-    var btn = document.getElementById('themeBtn');
-    function isDark() {
-      var t = document.documentElement.getAttribute('data-theme');
-      if (t) return t === 'dark';
-      return window.matchMedia('(prefers-color-scheme: dark)').matches;
+(function () {
+  const UI = {
+    zh: {
+      edit: '编辑', editing: '编辑中…', print: '保存 PDF', footer: '苑泽宇 · Alan Yuan',
+      offline: '云端数据暂时连接失败，当前显示的是页面内置快照。',
+      previewBanner: '正在预览未发布的修改（可切换左上角 中 / EN 检查两种语言效果）',
+      previewEdit: '继续编辑', previewPublish: '立即发布'
+    },
+    en: {
+      edit: 'Edit', editing: 'Editing…', print: 'Save PDF', footer: 'Alan Yuan · 苑泽宇',
+      offline: 'Live database unreachable. Showing built-in snapshot.',
+      previewBanner: 'Previewing unpublished changes (toggle 中 / EN above to check both languages)',
+      previewEdit: 'Back to editor', previewPublish: 'Publish now'
     }
-    btn.addEventListener('click', function () {
-      var next = isDark() ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      try { localStorage.setItem('alan-theme', next); } catch (e) {}
+  };
+
+  const seed = JSON.parse(document.getElementById('seed-data').textContent);
+  const state = {
+    published: { data: seed, version: 1, updated_at: null },
+    baseVersion: 1,
+    lang: localStorage.getItem('alan-resume-lang') === 'en' ? 'en' : 'zh',
+    mode: 'view',
+    draft: null,
+    draftNormalized: null,
+    activeEditLang: 'zh',
+    dirty: false,
+    password: sessionStorage.getItem('alan-resume-pw') || '',
+    unlocked: !!sessionStorage.getItem('alan-resume-pw'),
+    uidCounter: 1
+  };
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+
+  function safeUrl(u) {
+    const str = String(u || '').trim();
+    if (/^https?:\/\//i.test(str)) return str;
+    return 'https://github.com/lixiaoshuai-git';
+  }
+
+  function deepClone(o) { return JSON.parse(JSON.stringify(o)); }
+  function uid() { return 'u' + (state.uidCounter++) + '_' + Math.random().toString(36).slice(2, 7); }
+
+  function tagIds(draft) {
+    for (const lang of ['zh', 'en']) {
+      for (const s of draft[lang].sections) {
+        if (s.items) s.items.forEach(it => { if (!it._uid) Object.defineProperty(it, '_uid', { value: uid(), enumerable: false, writable: true, configurable: true }); });
+        if (s.rows) s.rows.forEach(r => { if (!r._uid) Object.defineProperty(r, '_uid', { value: uid(), enumerable: false, writable: true, configurable: true }); });
+      }
+    }
+  }
+
+  function stripInternal(draft) { return JSON.parse(JSON.stringify(draft)); }
+
+  function toast(msg) {
+    const slot = document.getElementById('toast-slot');
+    slot.innerHTML = `<div class="toast">${esc(msg)}</div>`;
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => { slot.innerHTML = ''; }, 3600);
+  }
+
+  function isDark() {
+    const t = document.documentElement.getAttribute('data-theme');
+    if (t) return t === 'dark';
+    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+
+  document.getElementById('themeBtn').addEventListener('click', () => {
+    const next = isDark() ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('alan-theme', next); } catch (e) {}
+  });
+
+
+  function fmtHonorText(text) {
+    let out = esc(text);
+    const phrases = [
+      '全国大学生数学竞赛', '省级三等奖', '省级二等奖', '省级一等奖',
+      '全国计算机等级考试二级', '国家奖学金', '实习直通资格',
+      'Non-Math', 'Fast-Track'
+    ];
+    for (const ph of phrases) {
+      if (out.includes(ph)) out = out.split(ph).join('<span class="keep">' + ph + '</span>');
+    }
+    out = out.replace(/（[^）]{1,16}）/g, m => '<span class="keep">' + m + '</span>');
+    return out;
+  }
+
+  function renderReadHTML(data, lang) {
+    const c = data.common || {};
+    const L = data[lang] || data.zh;
+    let h = `<header class="hero anim-in">
+      <div class="name-line"><h1>${esc(L.name)}</h1><span class="name-en">${esc(L.nameSub || '')}</span></div>
+      <div class="contacts">
+        <a class="contact-link" href="mailto:${esc(c.email)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>${esc(c.email)}</span></a>
+        <a class="contact-link" href="${esc(safeUrl(c.githubUrl))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span>${esc(c.githubText)}</span></a>
+      </div>
+    </header>`;
+
+    for (const s of L.sections) {
+      h += `<section><h2>${esc(s.title)}</h2>`;
+      if (s.type === 'education' || s.type === 'projects') {
+        for (const it of (s.items || [])) {
+          if (!it.title && !it.side && !(it.bullets && it.bullets.length)) continue;
+          let title = esc(it.title || '');
+          if (it.subtitle) title += ` <span class="role-inline">· ${esc(it.subtitle)}</span>`;
+          h += `<div class="item"><div class="item-head"><h3 class="item-title">${title}</h3>`;
+          if (it.side) h += `<span class="item-side">${esc(it.side)}</span>`;
+          h += `</div>`;
+          if (it.stack && it.stack.length) {
+            h += `<div class="stack">${it.stack.map(x => `<span class="keep">${esc(x)}</span>`).join(' <span class="sep">·</span> ')}</div>`;
+          }
+          if (it.bullets && it.bullets.length) {
+            if (s.type === 'education') {
+              h += `<div class="edu-lines">${it.bullets.map(b => `<p>${esc(b)}</p>`).join('')}</div>`;
+            } else {
+              h += `<ul class="bullets">${it.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>`;
+            }
+          }
+          h += `</div>`;
+        }
+      } else if (s.type === 'honors') {
+        const items = (s.items || []).filter(i => i.text);
+        h += `<ul class="honors">${items.map(i => `<li>${fmtHonorText(i.text)}</li>`).join('')}</ul>`;
+      } else if (s.type === 'skills') {
+        h += `<div class="skills">`;
+        for (const r of (s.rows || [])) {
+          if (!r.key && !(r.values && r.values.length)) continue;
+          const vals = (r.values || []).map(v => `<span class="keep">${esc(v)}</span>`).join(' <span class="sep">·</span> ');
+          h += `<div class="skill-row"><span class="skill-key">${esc(r.key)}</span><span class="skill-val">${vals}</span></div>`;
+        }
+        h += `</div>`;
+      }
+      h += `</section>`;
+    }
+    return h;
+  }
+
+  function updateChrome() {
+    const t = UI[state.lang];
+    document.documentElement.lang = state.lang === 'en' ? 'en' : 'zh-CN';
+    document.getElementById('langZh').classList.toggle('active', state.lang === 'zh');
+    document.getElementById('langEn').classList.toggle('active', state.lang === 'en');
+    document.getElementById('printLabel').textContent = t.print;
+    document.getElementById('footerName').textContent = t.footer;
+    document.getElementById('editBtn').textContent = (state.mode === 'preview') ? t.previewEdit : (state.mode === 'edit' ? t.editing : t.edit);
+    document.getElementById('editBtn').disabled = (state.mode === 'edit');
+    const fb = document.getElementById('footerLink');
+    fb.href = (state.published.data.common && state.published.data.common.githubUrl) || fb.href;
+
+    const bslot = document.getElementById('banner-slot');
+    if (state.mode === 'preview') {
+      bslot.innerHTML = `<div class="banner"><span>${t.previewBanner}</span><div style="display:flex;gap:6px"><button class="btn btn-sm" id="bannerBack">${t.previewEdit}</button><button class="btn btn-sm btn-primary" id="bannerPub">${t.previewPublish}</button></div></div>`;
+      document.getElementById('bannerBack').onclick = () => { state.mode = 'edit'; renderEditor(); };
+      document.getElementById('bannerPub').onclick = () => publish(false);
+    } else if (state.offlineNotice) {
+      bslot.innerHTML = `<div class="banner"><span>${t.offline}</span></div>`;
+    } else {
+      bslot.innerHTML = '';
+    }
+  }
+
+  function renderChromeVisibility() {
+    const view = document.getElementById('view-root');
+    const ed = document.getElementById('editor-root');
+    if (state.mode === 'edit') { view.style.display = 'none'; ed.style.display = ''; }
+    else { view.style.display = ''; ed.style.display = 'none'; }
+    updateChrome();
+  }
+
+  function showView(data) {
+    document.getElementById('view-root').innerHTML = renderReadHTML(data, state.lang);
+    renderChromeVisibility();
+  }
+
+  async function loadRemote() {
+    try {
+      const r = await fetch('/api/resume', { cache: 'no-store' });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const j = await r.json();
+      if (!j.ok || !j.data) throw new Error('bad payload');
+      state.published = { data: j.data, version: j.version, updated_at: j.updated_at };
+      state.baseVersion = j.version;
+      state.offlineNotice = false;
+      if (state.mode === 'view') showView(state.published.data);
+    } catch (e) {
+      state.offlineNotice = true;
+      updateChrome();
+    }
+  }
+
+  function openPasswordModal(onSuccess) {
+    const slot = document.getElementById('modal-slot');
+    slot.innerHTML = `<div class="modal-backdrop" id="mBg">
+      <div class="modal">
+        <h3>输入编辑密码</h3>
+        <p class="sub">验证通过后可在本标签页内直接在线修改中英文简历。密码只保存在当前标签页会话中，不会写进网页源码。</p>
+        <input class="input" type="password" id="pwInput" placeholder="编辑密码" autocomplete="current-password" />
+        <div class="err-text" id="pwErr" style="display:none;"></div>
+        <div class="modal-actions">
+          <button class="btn" id="pwCancel">取消</button>
+          <button class="btn btn-primary" id="pwOk">解锁编辑</button>
+        </div>
+      </div>
+    </div>`;
+    const inp = document.getElementById('pwInput');
+    inp.focus();
+    function close() { slot.innerHTML = ''; }
+    document.getElementById('mBg').addEventListener('click', e => { if (e.target.id === 'mBg') close(); });
+    document.getElementById('pwCancel').onclick = close;
+    async function submit() {
+      const pw = inp.value;
+      const err = document.getElementById('pwErr');
+      err.style.display = 'none';
+      document.getElementById('pwOk').disabled = true;
+      try {
+        const r = await fetch('/api/resume?action=verify', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Edit-Password': pw }, body: '{}' });
+        const j = await r.json().catch(() => ({}));
+        if (r.ok && j.ok) {
+          state.password = pw;
+          state.unlocked = true;
+          try { sessionStorage.setItem('alan-resume-pw', pw); } catch (e) {}
+          close();
+          onSuccess();
+        } else {
+          err.textContent = j.message || '密码不正确。';
+          err.style.display = 'block';
+          document.getElementById('pwOk').disabled = false;
+        }
+      } catch (e) {
+        err.textContent = '网络错误：' + e.message;
+        err.style.display = 'block';
+        document.getElementById('pwOk').disabled = false;
+      }
+    }
+    document.getElementById('pwOk').onclick = submit;
+    inp.addEventListener('keydown', e => { if (e.key === 'Enter') submit(); });
+  }
+
+  // ---------------- Editor ----------------
+  function enterEdit(freshData) {
+    state.draft = deepClone(freshData || state.published.data);
+    tagIds(state.draft);
+    state.activeEditLang = state.lang;
+    state.dirty = false;
+    state.mode = 'edit';
+    renderEditor();
+  }
+
+  function fld(label, val, f, type) {
+    return `<div class="field"><label class="edit-label">${esc(label)}</label><input class="input" type="${type || 'text'}" data-f="${esc(f)}" value="${esc(val == null ? '' : val)}" /></div>`;
+  }
+
+  function textArea(label, val, f, rows) {
+    return `<div class="field"><label class="edit-label">${esc(label)}</label><textarea class="textarea" rows="${rows || 3}" data-f="${esc(f)}">${esc(val == null ? '' : val)}</textarea></div>`;
+  }
+
+  function renderEditor() {
+    const root = document.getElementById('editor-root');
+    const lang = state.activeEditLang;
+    const L = state.draft[lang];
+    const C = state.draft.common;
+
+    let h = `<div class="edit-tabs">
+      <span style="font-size:12.5px;color:var(--muted);margin-right:6px;">当前编辑内容语言：</span>
+      <button type="button" class="btn btn-sm ${lang === 'zh' ? 'btn-primary' : ''}" data-elang="zh">中文内容</button>
+      <button type="button" class="btn btn-sm ${lang === 'en' ? 'btn-primary' : ''}" data-elang="en">English 内容</button>
+      <span style="font-size:12px;color:var(--muted);margin-left:6px;">（邮箱和 GitHub 链接中英文共用）</span>
+    </div>`;
+
+    h += `<div class="edit-card">
+      <p class="edit-card-title">页眉与联系方式</p>
+      <div class="grid-2">${fld('姓名', L.name, 'meta:name')}${fld('副名 / 英文名', L.nameSub, 'meta:nameSub')}</div>
+      <div class="grid-2">${fld('邮箱（共用）', C.email, 'common:email')}${fld('GitHub 显示文字（共用）', C.githubText, 'common:githubText')}</div>
+      ${fld('GitHub 链接 URL（共用）', C.githubUrl, 'common:githubUrl')}
+    </div>`;
+
+    L.sections.forEach((s, si) => {
+      h += `<div class="edit-card">${fld('模块标题', s.title, `sec:${si}:title`)}`;
+      if (s.type === 'education' || s.type === 'projects') {
+        (s.items || []).forEach((it, ii) => {
+          h += `<div class="edit-item" data-sec="${si}" data-uid="${it._uid}">
+            <div class="edit-item-bar">
+              <span>条目 ${ii + 1}</span>
+              <span>
+                <button type="button" class="mini-btn" data-act="up" data-sec="${si}" data-uid="${it._uid}">↑ 上移</button>
+                <button type="button" class="mini-btn" data-act="down" data-sec="${si}" data-uid="${it._uid}">↓ 下移</button>
+                <button type="button" class="mini-btn" data-act="del" data-sec="${si}" data-uid="${it._uid}">删除</button>
+              </span>
+            </div>
+            <div class="grid-2">${fld('标题', it.title, 'item:title')}${fld('右侧小字标签（如 后端负责人 / 成都）', it.side, 'item:side')}</div>
+            ${fld('副标题（跟在标题后，可留空，如 计算机学院 · 软件工程）', it.subtitle, 'item:subtitle')}
+            ${fld('技术栈标签（用逗号分隔；不需要可留空）', (it.stack || []).join(', '), 'item:stack')}
+            ${textArea('正文要点（每行一条，回车换行自动成为下一条）', (it.bullets || []).join('\n'), 'item:bullets', 3)}
+          </div>`;
+        });
+        h += `<button type="button" class="btn-dashed" data-act="add" data-sec="${si}">+ 新增一个条目</button>`;
+      } else if (s.type === 'honors') {
+        h += textArea('荣誉与奖项（每行一项，回车分隔；保存时自动排版）', (s.items || []).map(i => i.text).join('\n'), `honors:${si}`, 5);
+      } else if (s.type === 'skills') {
+        (s.rows || []).forEach((r, ri) => {
+          h += `<div class="edit-item" data-sec="${si}" data-uid="${r._uid}">
+            <div class="edit-item-bar"><span>技能分类 ${ri + 1}</span><span>
+              <button type="button" class="mini-btn" data-act="up-row" data-sec="${si}" data-uid="${r._uid}">↑</button>
+              <button type="button" class="mini-btn" data-act="down-row" data-sec="${si}" data-uid="${r._uid}">↓</button>
+              <button type="button" class="mini-btn" data-act="del-row" data-sec="${si}" data-uid="${r._uid}">删除</button>
+            </span></div>
+            <div class="grid-2">${fld('左侧分类名（如 编程语言）', r.key, 'row:key')}${fld('右侧内容（用逗号分隔）', (r.values || []).join(', '), 'row:values')}</div>
+          </div>`;
+        });
+        h += `<button type="button" class="btn-dashed" data-act="add-row" data-sec="${si}">+ 新增一行技能分类</button>`;
+      }
+      h += `</div>`;
     });
-  })();
+
+    root.innerHTML = h + `
+      <div class="sticky-actions">
+        <div class="group"><span style="font-size:12px;color:var(--muted);" id="dirtyLabel"></span></div>
+        <div class="group">
+          <button type="button" class="btn" id="edHistory">历史版本</button>
+          <button type="button" class="btn" id="edExport">下载 JSON</button>
+          <button type="button" class="btn" id="edPreview">预览效果</button>
+          <button type="button" class="btn btn-primary" id="edPublish">保存并发布</button>
+          <button type="button" class="btn" id="edExit">退出</button>
+        </div>
+      </div>`;
+
+    renderChromeVisibility();
+    updateDirtyLabel();
+
+    root.querySelectorAll('[data-elang]').forEach(b => {
+      b.onclick = () => switchEditLang(b.getAttribute('data-elang'));
+    });
+    root.querySelectorAll('[data-act]').forEach(b => {
+      b.onclick = () => handleStructural(b.getAttribute('data-act'), Number(b.getAttribute('data-sec')), b.getAttribute('data-uid'));
+    });
+    root.oninput = onFormInput;
+
+    document.getElementById('edPreview').onclick = doPreview;
+    document.getElementById('edPublish').onclick = () => publish(false);
+    document.getElementById('edExit').onclick = exitEdit;
+    document.getElementById('edHistory').onclick = openHistoryModal;
+    document.getElementById('edExport').onclick = downloadBackup;
+  }
+
+  function onFormInput() {
+    state.dirty = true;
+    updateDirtyLabel();
+  }
+
+  function updateDirtyLabel() {
+    const el = document.getElementById('dirtyLabel');
+    if (el) el.innerHTML = `基于 v${state.baseVersion} · ${state.dirty ? '<span class="dirty-dot">有未保存修改</span>' : '初始草稿已载入（点发布才公开）'}`;
+  }
+
+  function splitLines(s) { return String(s || '').split('\n').map(x => x.trim()).filter(Boolean); }
+  function splitCommas(s) { return String(s || '').split(/[,，、]/).map(x => x.trim()).filter(Boolean); }
+
+  function readFormToDraft() {
+    if (state.mode !== 'edit') return;
+    const root = document.getElementById('editor-root');
+    const lang = state.activeEditLang;
+    const L = state.draft[lang];
+    const C = state.draft.common;
+
+    const getM = f => { const el = root.querySelector(`[data-f="${f}"]`); return el ? el.value.trim() : ''; };
+
+    L.name = getM('meta:name');
+    L.nameSub = getM('meta:nameSub');
+    C.email = getM('common:email');
+    C.githubText = getM('common:githubText');
+    C.githubUrl = getM('common:githubUrl');
+
+    L.sections.forEach((s, si) => {
+      s.title = getM(`sec:${si}:title`);
+      if (s.type === 'education' || s.type === 'projects') {
+        const blocks = Array.from(root.querySelectorAll(`.edit-item[data-sec="${si}"]`));
+        const oldMap = {};
+        (s.items || []).forEach(it => { oldMap[it._uid] = it; });
+        const next = [];
+        blocks.forEach(b => {
+          const id = b.getAttribute('data-uid');
+          const it = oldMap[id] || {};
+          it._uid = id;
+          it.title = b.querySelector('[data-f="item:title"]').value.trim();
+          it.side = b.querySelector('[data-f="item:side"]').value.trim();
+          it.subtitle = b.querySelector('[data-f="item:subtitle"]').value.trim();
+          it.stack = splitCommas(b.querySelector('[data-f="item:stack"]').value);
+          it.bullets = splitLines(b.querySelector('[data-f="item:bullets"]').value);
+          next.push(it);
+        });
+        s.items = next;
+      } else if (s.type === 'honors') {
+        const ta = root.querySelector(`[data-f="honors:${si}"]`);
+        s.items = splitLines(ta ? ta.value : '').map(text => ({ text }));
+      } else if (s.type === 'skills') {
+        const blocks = Array.from(root.querySelectorAll(`.edit-item[data-sec="${si}"]`));
+        const oldMap = {};
+        (s.rows || []).forEach(r => { oldMap[r._uid] = r; });
+        const next = [];
+        blocks.forEach(b => {
+          const id = b.getAttribute('data-uid');
+          const r = oldMap[id] || {};
+          r._uid = id;
+          r.key = b.querySelector('[data-f="row:key"]').value.trim();
+          r.values = splitCommas(b.querySelector('[data-f="row:values"]').value);
+          next.push(r);
+        });
+        s.rows = next;
+      }
+    });
+  }
+
+  function switchEditLang(newLang) {
+    if (newLang !== state.activeEditLang && state.mode === 'edit') readFormToDraft();
+    state.activeEditLang = newLang;
+    state.lang = newLang;
+    try { localStorage.setItem('alan-resume-lang', newLang); } catch (e) {}
+    if (state.mode === 'edit') renderEditor();
+  }
+
+  function moveInArray(arr, idx, dir) {
+    const ni = idx + dir;
+    if (ni < 0 || ni >= arr.length) return;
+    const [x] = arr.splice(idx, 1);
+    arr.splice(ni, 0, x);
+  }
+
+  function handleStructural(act, si, itemUid) {
+    readFormToDraft();
+    const s = state.draft[state.activeEditLang].sections[si];
+    state.dirty = true;
+    if (act === 'add') {
+      const it = { title: '', subtitle: '', side: '', stack: [], bullets: [] };
+      Object.defineProperty(it, '_uid', { value: uid(), enumerable: false, writable: true, configurable: true });
+      s.items.push(it);
+    } else if (act === 'add-row') {
+      const r = { key: '', values: [] };
+      Object.defineProperty(r, '_uid', { value: uid(), enumerable: false, writable: true, configurable: true });
+      s.rows.push(r);
+    } else if (s.items) {
+      const idx = s.items.findIndex(x => x._uid === itemUid);
+      if (idx < 0) return;
+      if (act === 'del') { if (confirm('确定删除这个条目吗？（点发布才会公开生效）')) s.items.splice(idx, 1); else return; }
+      if (act === 'up') moveInArray(s.items, idx, -1);
+      if (act === 'down') moveInArray(s.items, idx, 1);
+    } else if (s.rows) {
+      const idx = s.rows.findIndex(x => x._uid === itemUid);
+      if (idx < 0) return;
+      if (act === 'del-row') s.rows.splice(idx, 1);
+      if (act === 'up-row') moveInArray(s.rows, idx, -1);
+      if (act === 'down-row') moveInArray(s.rows, idx, 1);
+    }
+    renderEditor();
+  }
+
+  function doPreview() {
+    readFormToDraft();
+    state.draftNormalized = stripInternal(state.draft);
+    state.mode = 'preview';
+    showView(state.draftNormalized);
+  }
+
+  function exitEdit() {
+    if (state.dirty && !confirm('有尚未发布的修改，确定放弃并退出编辑吗？（已发布的版本不受影响）')) return;
+    state.mode = 'view';
+    state.draft = null;
+    state.dirty = false;
+    showView(state.published.data);
+  }
+
+  async function publish(force) {
+    try {
+      if (state.mode === 'edit') {
+        readFormToDraft();
+        state.draftNormalized = stripInternal(state.draft);
+      }
+      const payload = state.draftNormalized || state.published.data;
+      const pw = state.password;
+
+      const r = await fetch('/api/resume', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-Edit-Password': pw },
+        body: JSON.stringify({ data: payload, baseVersion: state.baseVersion, force: !!force })
+      });
+      const j = await r.json().catch(() => ({}));
+
+      if (r.status === 409 || j.error === 'conflict') {
+        openConflictModal(j.currentVersion || '新');
+        return;
+      }
+      if (r.status === 401) {
+        state.unlocked = false;
+        state.password = '';
+        try { sessionStorage.removeItem('alan-resume-pw'); } catch (e) {}
+        toast('登录已失效，请重新验证密码');
+        openPasswordModal(() => publish(false));
+        return;
+      }
+      if (!r.ok || !j.ok) {
+        toast(j.message || '保存失败，请重试');
+        return;
+      }
+
+      state.published = { data: payload, version: j.version, updated_at: j.updated_at };
+      state.baseVersion = j.version;
+      state.draft = deepClone(payload);
+      tagIds(state.draft);
+      state.draftNormalized = payload;
+      state.dirty = false;
+      state.mode = 'view';
+      showView(state.published.data);
+      toast(`已发布 v${j.version}，所有访客刷新即可看到`);
+    } catch (e) {
+      toast('网络异常：' + e.message);
+    }
+  }
+
+  function openConflictModal(curVer) {
+    const slot = document.getElementById('modal-slot');
+    slot.innerHTML = `<div class="modal-backdrop" id="mBg">
+      <div class="modal">
+        <h3>检测到另一台设备的更新（当前云端 v${esc(curVer)}）</h3>
+        <p class="sub">在你编辑期间，云端版本已被修改。为防止互相覆盖丢失内容，请选择处理方式。</p>
+        <div class="modal-actions" style="flex-direction:column;align-items:stretch;">
+          <button class="btn btn-primary" id="cfPull" style="height:36px;">拉取云端最新版（放弃本次草稿）</button>
+          <button class="btn" id="cfForce" style="height:36px;">以我的草稿强制覆盖（云端现有版本已自动存入历史）</button>
+          <button class="btn" id="cfCancel" style="height:36px;">先不保存，继续编辑</button>
+        </div>
+      </div>
+    </div>`;
+    const close = () => { slot.innerHTML = ''; };
+    document.getElementById('cfCancel').onclick = close;
+    document.getElementById('mBg').onclick = e => { if (e.target.id === 'mBg') close(); };
+    document.getElementById('cfForce').onclick = () => { close(); publish(true); };
+    document.getElementById('cfPull').onclick = async () => {
+      close();
+      await loadRemote();
+      enterEdit(state.published.data);
+      toast(`已拉取云端最新 v${state.baseVersion}，请在此基础上修改`);
+    };
+  }
+
+  function downloadBackup() {
+    let data;
+    if (state.mode === 'edit') { readFormToDraft(); data = stripInternal(state.draft); }
+    else if (state.mode === 'preview') data = state.draftNormalized;
+    else data = state.published.data;
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `resume-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    toast('JSON 备份已开始下载');
+  }
+
+  async function openHistoryModal() {
+    const slot = document.getElementById('modal-slot');
+    slot.innerHTML = `<div class="modal-backdrop" id="mBg"><div class="modal modal-wide"><p class="sub">正在加载历史版本…</p></div></div>`;
+    document.getElementById('mBg').onclick = e => { if (e.target.id === 'mBg') slot.innerHTML = ''; };
+    try {
+      const r = await fetch('/api/resume?action=history', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Edit-Password': state.password }, body: '{}' });
+      const j = await r.json();
+      if (!r.ok || !j.ok) { slot.innerHTML = ''; toast(j.message || '加载历史失败'); return; }
+      const rows = (j.history || []).map(h => {
+        const d = new Date(h.saved_at);
+        const timeStr = isNaN(d.getTime()) ? h.saved_at : d.toLocaleString(state.lang === 'en' ? 'en-US' : 'zh-CN', { hour12: false });
+        const isCur = j.current && j.current.version === h.version;
+        return `<div class="hist-row">
+          <div><strong>v${h.version}</strong>${isCur ? '<span class="hist-tag">当前线上</span>' : ''}<div style="font-size:12px;color:var(--muted);">${esc(timeStr)}</div></div>
+          <button class="btn btn-sm" data-restore="${h.version}">恢复此版本</button>
+        </div>`;
+      }).join('');
+      slot.innerHTML = `<div class="modal-backdrop" id="mBg2">
+        <div class="modal modal-wide">
+          <h3>历史版本（保留最近 50 个）</h3>
+          <p class="sub">点「恢复此版本」先把旧内容载入编辑器供检查，确认后点「保存并发布」才会作为新版本上线，历史记录不会被抹掉。</p>
+          <div style="max-height:50vh;overflow-y:auto;">${rows || '<p class="sub">暂无历史记录</p>'}</div>
+          <div class="modal-actions"><button class="btn" id="histClose">关闭</button></div>
+        </div>
+      </div>`;
+      document.getElementById('histClose').onclick = () => { slot.innerHTML = ''; };
+      document.getElementById('mBg2').onclick = e => { if (e.target.id === 'mBg2') slot.innerHTML = ''; };
+      slot.querySelectorAll('[data-restore]').forEach(b => {
+        b.onclick = async () => {
+          const v = Number(b.getAttribute('data-restore'));
+          b.disabled = true;
+          try {
+            const r2 = await fetch('/api/resume?action=history-get', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Edit-Password': state.password }, body: JSON.stringify({ version: v }) });
+            const j2 = await r2.json();
+            if (!r2.ok || !j2.ok) { toast(j2.message || '读取失败'); b.disabled = false; return; }
+            slot.innerHTML = '';
+            enterEdit(j2.data);
+            state.dirty = true;
+            updateDirtyLabel();
+            toast(`已载入 v${v} 到编辑器，确认后点「保存并发布」`);
+          } catch (e) {
+            toast('网络错误：' + e.message);
+            b.disabled = false;
+          }
+        };
+      });
+    } catch (e) {
+      slot.innerHTML = '';
+      toast('网络错误：' + e.message);
+    }
+  }
+
+  // ---------------- Topbar wiring ----------------
+  document.getElementById('langZh').onclick = () => switchViewLang('zh');
+  document.getElementById('langEn').onclick = () => switchViewLang('en');
+
+  function switchViewLang(l) {
+    if (state.mode === 'edit') { switchEditLang(l); return; }
+    state.lang = l;
+    state.activeEditLang = l;
+    try { localStorage.setItem('alan-resume-lang', l); } catch (e) {}
+    if (state.mode === 'preview') showView(state.draftNormalized);
+    else showView(state.published.data);
+  }
+
+  document.getElementById('editBtn').onclick = () => {
+    if (state.mode === 'preview') { state.mode = 'edit'; renderEditor(); return; }
+    if (state.unlocked && state.password) { enterEdit(); return; }
+    openPasswordModal(() => enterEdit());
+  };
+
+  document.getElementById('printBtn').onclick = () => {
+    const prevMode = state.mode;
+    let data = state.published.data;
+    if (prevMode === 'edit') { readFormToDraft(); data = stripInternal(state.draft); }
+    else if (prevMode === 'preview') data = state.draftNormalized;
+    document.getElementById('view-root').innerHTML = renderReadHTML(data, state.lang);
+    document.getElementById('view-root').style.display = '';
+    document.getElementById('editor-root').style.display = 'none';
+    window.print();
+    if (prevMode === 'edit') renderEditor();
+    else if (prevMode === 'preview') showView(state.draftNormalized);
+    else showView(state.published.data);
+  };
+
+  window.addEventListener('beforeunload', e => {
+    if (state.dirty) { e.preventDefault(); e.returnValue = ''; }
+  });
+
+  // Initial render + remote sync
+  showView(seed);
+  loadRemote();
+})();
 </script>
 </body>
 </html>
