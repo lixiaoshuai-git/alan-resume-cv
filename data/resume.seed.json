@@ -154,70 +154,27 @@
        "Python",
        "Java",
        "C / C++",
-       "JavaScript",
-       "TypeScript",
+       "JavaScript / TypeScript",
        "Rust"
       ]
      },
      {
-      "key": "前端",
+      "key": "Web 开发",
       "values": [
        "React 18",
        "Vue.js",
-       "UmiJS 4",
-       "KDesign",
-       "D3.js",
-       "HTML / CSS"
-      ]
-     },
-     {
-      "key": "后端与数据库",
-      "values": [
-       "Servlet / JSP",
-       "JDBC",
-       "Tomcat",
-       "RESTful API",
+       "UmiJS",
        "Node.js",
-       "数据库设计（ER 图 / 3NF）"
+       "MySQL"
       ]
      },
      {
       "key": "AI / ML",
       "values": [
        "PyTorch",
-       "VideoMAE",
        "LoRA",
        "RAG",
-       "元学习（MAML / MetaRS）",
-       "大模型 API",
-       "OCR",
-       "智能体（金蝶苍穹 · ima MCP）"
-      ]
-     },
-     {
-      "key": "网络与系统",
-      "values": [
-       "TCP/IP",
-       "UDP",
-       "DNS",
-       "DHCP",
-       "HTTP",
-       "VLAN / RIP / OSPF"
-      ]
-     },
-     {
-      "key": "工具与环境",
-      "values": [
-       "Git",
-       "Linux",
-       "MySQL",
-       "LaTeX",
-       "GitHub Pages",
-       "Node.js",
-       "Scoop",
-       "阿里云 PAI-DSW",
-       "Lex / Yacc",
-       "Lean 4"
+       "元学习（MAML / MetaRS）"
       ]
      },
      {
@@ -230,88 +187,7 @@
      }
     ]
    }
-  ],
-  "projects": {
-   "id": "projects",
-   "type": "projects",
-   "title": "项目与实践",
-   "items": [
-    {
-     "title": "赛诺菲 D.I.V.E. 菲凡极客项目",
-     "subtitle": "",
-     "side": "3 个月项目制实践",
-     "stack": [
-      "Python",
-      "大模型",
-      "RAG"
-     ],
-     "bullets": [
-      "独立完成针对LongMemEval项目的记忆系统建构，完成项目ppt并答辩。",
-      "面向长对话记忆问题，融合多路记忆检索与时间推理策略，LongMemEval 准确率 85.67 ± 0.31%（已知上界 87.90%），时间推理子集提升 4.5pp。"
-     ]
-    },
-    {
-     "title": "校园失物招领平台",
-     "subtitle": "",
-     "side": "后端负责人",
-     "stack": [
-      "Java 8",
-      "Servlet",
-      "JSP",
-      "MySQL",
-      "Tomcat"
-     ],
-     "bullets": [
-      "完成后端功能的开发与实现。",
-      "负责数据库表结构设计与物品智能匹配功能实现。"
-     ]
-    },
-    {
-     "title": "大学生心理健康智能平台（软件杯 · 金蝶苍穹）",
-     "subtitle": "",
-     "side": "前端开发 · 智能体开发",
-     "stack": [
-      "React 18",
-      "TypeScript",
-      "UmiJS 4",
-      "KDesign",
-      "金蝶 Agent Studio"
-     ],
-     "bullets": [
-      "心理问答平台：实现 login / student-chat / admin-workbench / counselor-dashboard 四类角色页面，拆分为自包含页面嵌入金蝶苍穹平台。",
-      "心理预警系统：基于 UmiJS 4 + KDesign 搭建预警工作台前端；心理健康智能体：基于金蝶 AI 苍穹 Agent Studio 结合 ima 知识库（MCP 连接器）提供咨询知识检索。"
-     ]
-    },
-    {
-     "title": "AI 辅助翻译助手（Electron 桌面应用）",
-     "subtitle": "",
-     "side": "软件著作权",
-     "stack": [
-      "Electron",
-      "Node.js",
-      "大模型 API",
-      "OCR"
-     ],
-     "bullets": [
-      "基于 Electron + Node.js 开发跨平台桌面翻译工具，集成大模型文本翻译与图片 OCR 识别。",
-      "独立完成需求、开发到软件著作权申请的全流程。"
-     ]
-    },
-    {
-     "title": "StockTransformer 量化选股模型",
-     "subtitle": "",
-     "side": "THU-BDC 2026",
-     "stack": [
-      "PyTorch",
-      "阿里云 PAI-DSW"
-     ],
-     "bullets": [
-      "构建 Listwise Learning-to-Rank Transformer 选股模型，输入 197 维量价特征。",
-      "采用等权 Top-5 持仓 5 日策略，基于阿里云 PAI-DSW 完成训练。"
-     ]
-    }
-   ]
-  }
+  ]
  },
  "en": {
   "name": "Alan Yuan",
@@ -462,70 +338,27 @@
        "Python",
        "Java",
        "C / C++",
-       "JavaScript",
-       "TypeScript",
+       "JavaScript / TypeScript",
        "Rust"
       ]
      },
      {
-      "key": "Frontend",
+      "key": "Web Development",
       "values": [
        "React 18",
        "Vue.js",
-       "UmiJS 4",
-       "KDesign",
-       "D3.js",
-       "HTML / CSS"
-      ]
-     },
-     {
-      "key": "Backend & Databases",
-      "values": [
-       "Servlet / JSP",
-       "JDBC",
-       "Tomcat",
-       "RESTful API",
+       "UmiJS",
        "Node.js",
-       "Database Design (ER / 3NF)"
+       "MySQL"
       ]
      },
      {
       "key": "AI / ML",
       "values": [
        "PyTorch",
-       "VideoMAE",
        "LoRA",
        "RAG",
-       "Meta-Learning (MAML / MetaRS)",
-       "LLM APIs",
-       "OCR",
-       "Agent Dev (Kingdee Cosmic · ima MCP)"
-      ]
-     },
-     {
-      "key": "Networking & Systems",
-      "values": [
-       "TCP/IP",
-       "UDP",
-       "DNS",
-       "DHCP",
-       "HTTP",
-       "VLAN / RIP / OSPF"
-      ]
-     },
-     {
-      "key": "Tools & Environment",
-      "values": [
-       "Git",
-       "Linux",
-       "MySQL",
-       "LaTeX",
-       "GitHub Pages",
-       "Node.js",
-       "Scoop",
-       "PAI-DSW",
-       "Lex/Yacc",
-       "Lean 4"
+       "Meta-Learning (MAML / MetaRS)"
       ]
      },
      {
@@ -538,87 +371,6 @@
      }
     ]
    }
-  ],
-  "projects": {
-   "id": "projects",
-   "type": "projects",
-   "title": "Projects & Experience",
-   "items": [
-    {
-     "title": "Sanofi D.I.V.E. Program",
-     "subtitle": "",
-     "side": "3-month Project-based Program",
-     "stack": [
-      "Python",
-      "LLM",
-      "RAG"
-     ],
-     "bullets": [
-      "Independently built the LongMemEval memory system, prepared the project slides and served as defense presenter.",
-      "Combined multi-path memory retrieval with temporal reasoning for long-term conversational memory; reached 85.67 ± 0.31% on LongMemEval (known upper bound 87.90%) with a 4.5pp gain on the temporal-reasoning subset."
-     ]
-    },
-    {
-     "title": "Campus Lost-and-Found Platform",
-     "subtitle": "",
-     "side": "Backend Lead",
-     "stack": [
-      "Java 8",
-      "Servlet",
-      "JSP",
-      "MySQL",
-      "Tomcat"
-     ],
-     "bullets": [
-      "Developed and implemented backend features.",
-      "Designed the database schema and implemented intelligent item-matching features."
-     ]
-    },
-    {
-     "title": "Student Mental Health Platform (Software Cup · Kingdee Cosmic)",
-     "subtitle": "",
-     "side": "Frontend · Agent Development",
-     "stack": [
-      "React 18",
-      "TypeScript",
-      "UmiJS 4",
-      "KDesign",
-      "Kingdee Agent Studio"
-     ],
-     "bullets": [
-      "Built a Q&A platform with four role-based pages (login, student-chat, admin-workbench, counselor-dashboard), delivered as self-contained pages embedded in Kingdee Cosmic.",
-      "Built the early-warning workbench frontend with UmiJS 4 + KDesign; developed the counseling agent on Kingdee AI Cosmic Agent Studio with an ima knowledge base (MCP connector)."
-     ]
-    },
-    {
-     "title": "AI-Assisted Translation Assistant (Electron Desktop App)",
-     "subtitle": "",
-     "side": "Software Copyright",
-     "stack": [
-      "Electron",
-      "Node.js",
-      "LLM API",
-      "OCR"
-     ],
-     "bullets": [
-      "Built a cross-platform desktop translation tool with Electron + Node.js, integrating LLM text translation and image OCR.",
-      "Completed the full workflow from requirements and development to software copyright registration."
-     ]
-    },
-    {
-     "title": "StockTransformer Quantitative Stock-Selection Model",
-     "subtitle": "",
-     "side": "THU-BDC 2026",
-     "stack": [
-      "PyTorch",
-      "Alibaba Cloud PAI-DSW"
-     ],
-     "bullets": [
-      "Built a Listwise Learning-to-Rank Transformer stock-selection model over 197-dimensional price–volume features.",
-      "Adopted an equal-weight Top-5, 5-day holding strategy and trained the model on Alibaba Cloud PAI-DSW."
-     ]
-    }
-   ]
-  }
+  ]
  }
 }

@@ -16,11 +16,15 @@ Bilingual (中文 / English) personal resume with password-protected online edit
   - `POST /api/resume?action=verify` — verify edit password.
   - `POST /api/resume` (default / `?action=save`) — save with optimistic lock (`baseVersion`); returns `409` on concurrent edits (`force: true` to override). Writes `resume_state` + `resume_history` in one atomic D1 batch and prunes history to 50 versions.
   - `POST /api/resume?action=history` / `?action=history-get` — list / fetch historical versions.
+- **Bilingual auto-translation**: Pages Function at `functions/api/translate.js`
+  - `POST /api/translate` (edit password required) — body `{ from: 'zh'|'en', items: [{ kind, text, prevText, prevTarget }] }`, returns `{ ok, results: string[] }`.
+  - Calls Workers AI (`env.AI` binding, model `@cf/meta/llama-3.3-70b-instruct-fp8-fast`). In the editor, editing one language automatically updates the other language's field 1.2s after you stop typing (toggle 「自动翻译另一语言」).
+- **Project config**: `wrangler.toml` — Pages output dir, D1 binding `DB` and Workers AI binding `AI`.
 - **Secrets**: `EDIT_PASSWORD` is stored as a Cloudflare Pages encrypted secret (`secret_text`), never committed to GitHub. Passwords are only kept in the browser's `sessionStorage`.
 
 ## CI/CD
 
-Push to `main` → GitHub Actions runs `wrangler pages deploy site --project-name=alan-resume-cv --branch=main` from the repo root, deploying both static assets (`site/`) and Pages Functions (`functions/`).
+Push to `main` → GitHub Actions runs `wrangler pages deploy --branch=main` from the repo root (project name, output dir and bindings come from `wrangler.toml`), deploying both static assets (`site/`) and Pages Functions (`functions/`).
 
 ## Local preview
 
@@ -29,8 +33,8 @@ Static fallback preview (API will gracefully fall back to embedded snapshot):
 python3 -m http.server 8000 -d site
 ```
 
-Full local dev with local D1:
+Full local dev with local D1 (`wrangler.toml` provides the bindings):
 ```bash
 echo 'EDIT_PASSWORD=<local-test-password>' > .dev.vars   # gitignored
-npx wrangler pages dev site --d1 DB=local-test --persist-to /tmp/wrangler-local
+npx wrangler pages dev
 ```

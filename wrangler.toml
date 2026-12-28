@@ -1,0 +1,14 @@
+# Cloudflare Pages project configuration (source of truth for bindings / compatibility date).
+# Content itself lives in D1 (see functions/api/resume.js); this file only configures the project.
+name = "alan-resume-cv"
+pages_build_output_dir = "./site"
+compatibility_date = "2026-12-27"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "DB"
+database_id = "07adf39e-8f7f-48ec-929e-e8c7a7d1e77e"
+
+# Workers AI binding used by /api/translate (bilingual auto-translation in the editor)
+[ai]
+binding = "AI"

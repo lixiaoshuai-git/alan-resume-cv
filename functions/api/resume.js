@@ -4,7 +4,7 @@
 
 const MAX_BYTES = 256 * 1024;
 
-function json(obj, status = 200, extra = {}) {
+export function json(obj, status = 200, extra = {}) {
   return new Response(JSON.stringify(obj), {
     status,
     headers: {
@@ -21,7 +21,7 @@ async function sha256Hex(str) {
   return Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, '0')).join('');
 }
 
-async function checkAuth(request, env) {
+export async function checkAuth(request, env) {
   const expected = env.EDIT_PASSWORD;
   if (!expected) return { ok: false, resp: json({ ok: false, error: 'server_not_configured', message: '服务端尚未配置编辑密码。' }, 500) };
   const given = request.headers.get('x-edit-password') || '';

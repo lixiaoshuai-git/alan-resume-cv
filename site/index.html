@@ -138,6 +138,13 @@
   /* Banners, editor & modals */
   .banner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 10px 13px; border: 1px solid var(--btn-border); border-radius: 9px; font-size: 12.5px; color: var(--ink-body); margin-bottom: 22px; background: var(--btn-hover); }
   .edit-tabs { display: flex; gap: 6px; margin-bottom: 16px; flex-wrap: wrap; align-items: center; }
+  .autotrans { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; color: var(--ink-body); margin-left: 10px; cursor: pointer; user-select: none; }
+  .autotrans input { margin: 0; accent-color: var(--ink); }
+  .trans-status { font-size: 12px; color: var(--muted); margin-left: 2px; }
+  .trans-status.busy { color: #b45309; }
+  .trans-status.err { color: #b91c1c; }
+  html[data-theme="dark"] .trans-status.busy { color: #fbbf24; }
+  html[data-theme="dark"] .trans-status.err { color: #fca5a5; }
   .edit-card { border: 1px solid var(--btn-border); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
   .edit-card-title { font-size: 13.5px; font-weight: 600; color: var(--ink); margin: 0 0 12px; }
   .edit-item { border: 1px solid var(--line); border-radius: 10px; padding: 13px; margin-bottom: 12px; }
@@ -204,27 +211,27 @@
     .topbar, footer, .banner, #editor-root, .sticky-actions, .modal-backdrop, .toast { display: none !important; }
     #view-root { display: block !important; }
     .anim-in { animation: none !important; opacity: 1 !important; transform: none !important; }
-    .hero { padding-bottom: 7pt; border-bottom: 1px solid #ccc; }
+    .hero { padding-bottom: 8.5pt; border-bottom: 1px solid #ccc; }
     h1 { font-size: 18pt; color: #000; }
     .name-en { font-size: 10.5pt; color: #444; }
     .contacts { margin-top: 4pt; gap: 5pt 16pt; font-size: 8.5pt; }
     .contact-link { color: #111; }
     .contact-link svg { display: none; }
-    section { margin-top: 8pt; break-inside: avoid; }
-    h2 { font-size: 8pt; margin-bottom: 3.5pt; color: #444; letter-spacing: 0.05em; }
-    .item + .item { margin-top: 5.5pt; break-inside: avoid; }
+    section { margin-top: 10pt; break-inside: avoid; }
+    h2 { font-size: 8pt; margin-bottom: 4pt; color: #444; letter-spacing: 0.05em; }
+    .item + .item { margin-top: 7pt; break-inside: avoid; }
     .item-title { font-size: 10pt; color: #000; }
     .item-title .role-inline { font-size: 9pt; color: #222; }
     .item-side, .stack { font-size: 8pt; color: #555; }
     .stack { margin-top: 0.5pt; }
-    ul.bullets { margin-top: 1.5pt; }
-    ul.bullets li { font-size: 9pt; line-height: 1.44; color: #222; }
+    ul.bullets { margin-top: 2pt; }
+    ul.bullets li { font-size: 9pt; line-height: 1.52; color: #222; }
     ul.bullets li + li { margin-top: 0.5pt; }
-    .edu-lines { margin-top: 1.5pt; font-size: 9pt; }
+    .edu-lines { margin-top: 2pt; font-size: 9pt; }
     .edu-lines p + p { margin-top: 1pt; }
-    .honors { gap: 2pt 22pt; }
+    .honors { gap: 3pt 22pt; }
     .honors li { font-size: 9pt; line-height: 1.5; color: #222; }
-    .skills { row-gap: 2.5pt; column-gap: 14pt; }
+    .skills { row-gap: 3.5pt; column-gap: 14pt; }
     .skill-key, .skill-val { font-size: 9pt; color: #222; }
     a { color: #111; text-decoration-color: #999; }
     @page { size: A4; margin: 10mm 12mm; }
@@ -260,7 +267,7 @@
         <a class="contact-link" href="mailto:alan.yuan@foxmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg><span>alan.yuan@foxmail.com</span></a>
         <a class="contact-link" href="https://github.com/lixiaoshuai-git" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg><span>github.com/lixiaoshuai-git</span></a>
       </div>
-    </header><section><h2>教育背景</h2><div class="item"><div class="item-head"><h3 class="item-title">四川大学 <span class="role-inline">· 计算机学院 · 软件工程（本科）</span></h3><span class="item-side">成都</span></div><div class="edu-lines"><p>2024 级本科生</p><p>GPA 3.85</p><p>英语成绩：CET-4 530，CET-6 591</p><p>数学基础：高等数学 95 / 88（上 / 下）、线性代数 90、概率统计 98</p><p>核心课程：数据结构、操作系统、计算机网络、数据库系统、计算机组成原理、离散数学、编译原理、软件测试</p></div></div></section><section><h2>科研经历</h2><div class="item"><div class="item-head"><h3 class="item-title">云遮挡场景下的遥感图像融合研究</h3><span class="item-side">课题组方向</span></div><div class="stack"><span class="keep">Python</span> <span class="sep">·</span> <span class="keep">PyTorch</span> <span class="sep">·</span> <span class="keep">光学-SAR 多模态分割</span></div><ul class="bullets"><li>围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。</li><li>完成实验指标对比与失败案例分析。</li></ul></div><div class="item"><div class="item-head"><h3 class="item-title">多模态大模型儿童口面部肌肉功能评估系统</h3><span class="item-side">校级大创</span></div><div class="stack"><span class="keep">PyTorch</span> <span class="sep">·</span> <span class="keep">VideoMAE</span> <span class="sep">·</span> <span class="keep">LoRA</span> <span class="sep">·</span> <span class="keep">RAG</span></div><ul class="bullets"><li>负责面部肌肉视频数据预处理与训练流程搭建，基于 VideoMAE-SSV2 以 LoRA 做参数高效微调。</li><li>结合 RAG 检索增强评估知识，提升评估结论的可解释性。</li></ul></div></section><section><h2>项目与实践</h2><div class="item"><div class="item-head"><h3 class="item-title">赛诺菲 D.I.V.E. 菲凡极客项目</h3><span class="item-side">3 个月项目制实践</span></div><div class="stack"><span class="keep">Python</span> <span class="sep">·</span> <span class="keep">大模型</span> <span class="sep">·</span> <span class="keep">RAG</span></div><ul class="bullets"><li>独立完成针对LongMemEval项目的记忆系统建构，完成项目ppt并答辩。</li><li>融合多路记忆检索与时间推理策略，LongMemEval 准确率 85.67 ± 0.31%（已知上界 87.90%），时间推理子集提升 4.5pp。</li></ul></div><div class="item"><div class="item-head"><h3 class="item-title">校园失物招领平台</h3><span class="item-side">后端负责人</span></div><div class="stack"><span class="keep">Java 8</span> <span class="sep">·</span> <span class="keep">Servlet</span> <span class="sep">·</span> <span class="keep">JSP</span> <span class="sep">·</span> <span class="keep">MySQL</span> <span class="sep">·</span> <span class="keep">Tomcat</span></div><ul class="bullets"><li>完成后端功能的开发与实现。</li><li>负责数据库表结构设计与物品智能匹配功能实现。</li></ul></div><div class="item"><div class="item-head"><h3 class="item-title">大学生心理健康智能平台（软件杯 · 金蝶苍穹）</h3><span class="item-side">前端开发 · 智能体开发</span></div><div class="stack"><span class="keep">React 18</span> <span class="sep">·</span> <span class="keep">TypeScript</span> <span class="sep">·</span> <span class="keep">UmiJS 4</span> <span class="sep">·</span> <span class="keep">KDesign</span> <span class="sep">·</span> <span class="keep">金蝶 Agent Studio</span></div><ul class="bullets"><li>心理问答平台：实现 login / student-chat / admin-workbench / counselor-dashboard 四类角色页面并嵌入金蝶苍穹平台。</li><li>心理预警系统：UmiJS 4 + KDesign 预警工作台；心理健康智能体：金蝶 Agent Studio + ima 知识库（MCP）。</li></ul></div></section><section><h2>荣誉与奖励</h2><ul class="honors"><li><span class="keep">国家奖学金</span></li><li>四川大学优秀学生</li><li><span class="keep">全国计算机等级考试二级</span></li><li><span class="keep">全国大学生数学竞赛</span><span class="keep">（非数学 A 类）</span><span class="keep">省级一等奖</span></li><li>全国大学生数学建模竞赛 <span class="keep">省级二等奖</span></li><li>赛诺菲 D.I.V.E. 菲凡极客 NextGen 奖学金及<span class="keep">实习直通资格</span></li></ul></section><section><h2>专业技能</h2><div class="skills"><div class="skill-row"><span class="skill-key">编程语言</span><span class="skill-val"><span class="keep">Python</span> <span class="sep">·</span> <span class="keep">Java</span> <span class="sep">·</span> <span class="keep">C / C++</span> <span class="sep">·</span> <span class="keep">JavaScript</span> <span class="sep">·</span> <span class="keep">TypeScript</span> <span class="sep">·</span> <span class="keep">Rust</span></span></div><div class="skill-row"><span class="skill-key">前端</span><span class="skill-val"><span class="keep">React 18</span> <span class="sep">·</span> <span class="keep">Vue.js</span> <span class="sep">·</span> <span class="keep">UmiJS 4</span> <span class="sep">·</span> <span class="keep">KDesign</span> <span class="sep">·</span> <span class="keep">D3.js</span> <span class="sep">·</span> <span class="keep">HTML / CSS</span></span></div><div class="skill-row"><span class="skill-key">后端与数据库</span><span class="skill-val"><span class="keep">Servlet / JSP</span> <span class="sep">·</span> <span class="keep">JDBC</span> <span class="sep">·</span> <span class="keep">Tomcat</span> <span class="sep">·</span> <span class="keep">RESTful API</span> <span class="sep">·</span> <span class="keep">Node.js</span> <span class="sep">·</span> <span class="keep">数据库设计（ER 图 / 3NF）</span></span></div><div class="skill-row"><span class="skill-key">AI / ML</span><span class="skill-val"><span class="keep">PyTorch</span> <span class="sep">·</span> <span class="keep">VideoMAE</span> <span class="sep">·</span> <span class="keep">LoRA</span> <span class="sep">·</span> <span class="keep">RAG</span> <span class="sep">·</span> <span class="keep">元学习（MAML / MetaRS）</span> <span class="sep">·</span> <span class="keep">大模型 API</span> <span class="sep">·</span> <span class="keep">OCR</span> <span class="sep">·</span> <span class="keep">智能体（金蝶苍穹 · ima MCP）</span></span></div><div class="skill-row"><span class="skill-key">网络与系统</span><span class="skill-val"><span class="keep">TCP/IP</span> <span class="sep">·</span> <span class="keep">UDP</span> <span class="sep">·</span> <span class="keep">DNS</span> <span class="sep">·</span> <span class="keep">DHCP</span> <span class="sep">·</span> <span class="keep">HTTP</span> <span class="sep">·</span> <span class="keep">VLAN / RIP / OSPF</span></span></div><div class="skill-row"><span class="skill-key">工具与环境</span><span class="skill-val"><span class="keep">Git</span> <span class="sep">·</span> <span class="keep">Linux</span> <span class="sep">·</span> <span class="keep">MySQL</span> <span class="sep">·</span> <span class="keep">LaTeX</span> <span class="sep">·</span> <span class="keep">GitHub Pages</span> <span class="sep">·</span> <span class="keep">Node.js</span> <span class="sep">·</span> <span class="keep">Scoop</span> <span class="sep">·</span> <span class="keep">阿里云 PAI-DSW</span> <span class="sep">·</span> <span class="keep">Lex / Yacc</span> <span class="sep">·</span> <span class="keep">Lean 4</span></span></div><div class="skill-row"><span class="skill-key">建模与量化</span><span class="skill-val"><span class="keep">Transformer</span> <span class="sep">·</span> <span class="keep">Learning-to-Rank</span> <span class="sep">·</span> <span class="keep">Python 数值模拟</span></span></div></div></section>
+    </header><section><h2>教育背景</h2><div class="item"><div class="item-head"><h3 class="item-title">四川大学 <span class="role-inline">· 计算机学院 · 软件工程（本科）</span></h3><span class="item-side">成都</span></div><div class="edu-lines"><p>2024 级本科生</p><p>GPA 3.85</p><p>英语成绩：CET-4 530，CET-6 591</p><p>数学基础：高等数学 95 / 88（上 / 下）、线性代数 90、概率统计 98</p><p>核心课程：数据结构、操作系统、计算机网络、数据库系统、计算机组成原理、离散数学、编译原理、软件测试</p></div></div></section><section><h2>科研经历</h2><div class="item"><div class="item-head"><h3 class="item-title">云遮挡场景下的遥感图像融合研究</h3><span class="item-side">课题组方向</span></div><div class="stack"><span class="keep">Python</span> <span class="sep">·</span> <span class="keep">PyTorch</span> <span class="sep">·</span> <span class="keep">光学-SAR 多模态分割</span></div><ul class="bullets"><li>围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。</li><li>完成实验指标对比与失败案例分析。</li></ul></div><div class="item"><div class="item-head"><h3 class="item-title">多模态大模型儿童口面部肌肉功能评估系统</h3><span class="item-side">校级大创</span></div><div class="stack"><span class="keep">PyTorch</span> <span class="sep">·</span> <span class="keep">VideoMAE</span> <span class="sep">·</span> <span class="keep">LoRA</span> <span class="sep">·</span> <span class="keep">RAG</span></div><ul class="bullets"><li>负责面部肌肉视频数据预处理与训练流程搭建，基于 VideoMAE-SSV2 以 LoRA 做参数高效微调。</li><li>结合 RAG 检索增强评估知识，提升评估结论的可解释性。</li></ul></div></section><section><h2>项目与实践</h2><div class="item"><div class="item-head"><h3 class="item-title">赛诺菲 D.I.V.E. 菲凡极客项目</h3><span class="item-side">3 个月项目制实践</span></div><div class="stack"><span class="keep">Python</span> <span class="sep">·</span> <span class="keep">大模型</span> <span class="sep">·</span> <span class="keep">RAG</span></div><ul class="bullets"><li>独立完成针对LongMemEval项目的记忆系统建构，完成项目ppt并答辩。</li><li>融合多路记忆检索与时间推理策略，LongMemEval 准确率 85.67 ± 0.31%（已知上界 87.90%），时间推理子集提升 4.5pp。</li></ul></div><div class="item"><div class="item-head"><h3 class="item-title">校园失物招领平台</h3><span class="item-side">后端负责人</span></div><div class="stack"><span class="keep">Java 8</span> <span class="sep">·</span> <span class="keep">Servlet</span> <span class="sep">·</span> <span class="keep">JSP</span> <span class="sep">·</span> <span class="keep">MySQL</span> <span class="sep">·</span> <span class="keep">Tomcat</span></div><ul class="bullets"><li>完成后端功能的开发与实现。</li><li>负责数据库表结构设计与物品智能匹配功能实现。</li></ul></div><div class="item"><div class="item-head"><h3 class="item-title">大学生心理健康智能平台（软件杯 · 金蝶苍穹）</h3><span class="item-side">前端开发 · 智能体开发</span></div><div class="stack"><span class="keep">React 18</span> <span class="sep">·</span> <span class="keep">TypeScript</span> <span class="sep">·</span> <span class="keep">UmiJS 4</span> <span class="sep">·</span> <span class="keep">KDesign</span> <span class="sep">·</span> <span class="keep">金蝶 Agent Studio</span></div><ul class="bullets"><li>心理问答平台：实现 login / student-chat / admin-workbench / counselor-dashboard 四类角色页面并嵌入金蝶苍穹平台。</li><li>心理预警系统：UmiJS 4 + KDesign 预警工作台；心理健康智能体：金蝶 Agent Studio + ima 知识库（MCP）。</li></ul></div></section><section><h2>荣誉与奖励</h2><ul class="honors"><li><span class="keep">国家奖学金</span></li><li>四川大学优秀学生</li><li><span class="keep">全国计算机等级考试二级</span></li><li><span class="keep">全国大学生数学竞赛</span><span class="keep">（非数学 A 类）</span><span class="keep">省级一等奖</span></li><li>全国大学生数学建模竞赛 <span class="keep">省级二等奖</span></li><li>赛诺菲 D.I.V.E. 菲凡极客 NextGen 奖学金及<span class="keep">实习直通资格</span></li></ul></section><section><h2>专业技能</h2><div class="skills"><div class="skill-row"><span class="skill-key">编程语言</span><span class="skill-val"><span class="keep">Python</span> <span class="sep">·</span> <span class="keep">Java</span> <span class="sep">·</span> <span class="keep">C / C++</span> <span class="sep">·</span> <span class="keep">JavaScript / TypeScript</span> <span class="sep">·</span> <span class="keep">Rust</span></span></div><div class="skill-row"><span class="skill-key">Web 开发</span><span class="skill-val"><span class="keep">React 18</span> <span class="sep">·</span> <span class="keep">Vue.js</span> <span class="sep">·</span> <span class="keep">UmiJS</span> <span class="sep">·</span> <span class="keep">Node.js</span> <span class="sep">·</span> <span class="keep">MySQL</span></span></div><div class="skill-row"><span class="skill-key">AI / ML</span><span class="skill-val"><span class="keep">PyTorch</span> <span class="sep">·</span> <span class="keep">LoRA</span> <span class="sep">·</span> <span class="keep">RAG</span> <span class="sep">·</span> <span class="keep">元学习（MAML / MetaRS）</span></span></div><div class="skill-row"><span class="skill-key">建模与量化</span><span class="skill-val"><span class="keep">Transformer</span> <span class="sep">·</span> <span class="keep">Learning-to-Rank</span> <span class="sep">·</span> <span class="keep">Python 数值模拟</span></span></div></div></section>
       </div>
       <div id="editor-root" style="display:none;"></div>
     </main>
@@ -273,7 +280,7 @@
 
   <div id="modal-slot"></div>
   <div id="toast-slot"></div>
-  <script type="application/json" id="seed-data">{"schemaVersion": 1, "common": {"email": "alan.yuan@foxmail.com", "githubText": "github.com/lixiaoshuai-git", "githubUrl": "https://github.com/lixiaoshuai-git"}, "zh": {"name": "苑泽宇", "nameSub": "Alan Yuan", "sections": [{"id": "education", "type": "education", "title": "教育背景", "items": [{"title": "四川大学", "subtitle": "计算机学院 · 软件工程（本科）", "side": "成都", "stack": [], "bullets": ["2024 级本科生", "GPA 3.85", "英语成绩：CET-4 530，CET-6 591", "数学基础：高等数学 95 / 88（上 / 下）、线性代数 90、概率统计 98", "核心课程：数据结构、操作系统、计算机网络、数据库系统、计算机组成原理、离散数学、编译原理、软件测试"]}]}, {"id": "research", "type": "projects", "title": "科研经历", "items": [{"title": "云遮挡场景下的遥感图像融合研究", "subtitle": "", "side": "课题组方向", "stack": ["Python", "PyTorch", "光学-SAR 多模态分割"], "bullets": ["围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。", "完成实验指标对比与失败案例分析。"]}, {"title": "多模态大模型儿童口面部肌肉功能评估系统", "subtitle": "", "side": "校级大创", "stack": ["PyTorch", "VideoMAE", "LoRA", "RAG"], "bullets": ["负责面部肌肉视频数据预处理与训练流程搭建，基于 VideoMAE-SSV2 以 LoRA 做参数高效微调。", "结合 RAG 检索增强评估知识，提升评估结论的可解释性。"]}]}, {"id": "projects", "type": "projects", "title": "项目与实践", "items": [{"title": "赛诺菲 D.I.V.E. 菲凡极客项目", "subtitle": "", "side": "3 个月项目制实践", "stack": ["Python", "大模型", "RAG"], "bullets": ["独立完成针对LongMemEval项目的记忆系统建构，完成项目ppt并答辩。", "融合多路记忆检索与时间推理策略，LongMemEval 准确率 85.67 ± 0.31%（已知上界 87.90%），时间推理子集提升 4.5pp。"]}, {"title": "校园失物招领平台", "subtitle": "", "side": "后端负责人", "stack": ["Java 8", "Servlet", "JSP", "MySQL", "Tomcat"], "bullets": ["完成后端功能的开发与实现。", "负责数据库表结构设计与物品智能匹配功能实现。"]}, {"title": "大学生心理健康智能平台（软件杯 · 金蝶苍穹）", "subtitle": "", "side": "前端开发 · 智能体开发", "stack": ["React 18", "TypeScript", "UmiJS 4", "KDesign", "金蝶 Agent Studio"], "bullets": ["心理问答平台：实现 login / student-chat / admin-workbench / counselor-dashboard 四类角色页面并嵌入金蝶苍穹平台。", "心理预警系统：UmiJS 4 + KDesign 预警工作台；心理健康智能体：金蝶 Agent Studio + ima 知识库（MCP）。"]}]}, {"id": "honors", "type": "honors", "title": "荣誉与奖励", "items": [{"text": "国家奖学金"}, {"text": "四川大学优秀学生"}, {"text": "全国计算机等级考试二级"}, {"text": "全国大学生数学竞赛（非数学 A 类）省级一等奖"}, {"text": "全国大学生数学建模竞赛 省级二等奖"}, {"text": "赛诺菲 D.I.V.E. 菲凡极客 NextGen 奖学金及实习直通资格"}]}, {"id": "skills", "type": "skills", "title": "专业技能", "rows": [{"key": "编程语言", "values": ["Python", "Java", "C / C++", "JavaScript", "TypeScript", "Rust"]}, {"key": "前端", "values": ["React 18", "Vue.js", "UmiJS 4", "KDesign", "D3.js", "HTML / CSS"]}, {"key": "后端与数据库", "values": ["Servlet / JSP", "JDBC", "Tomcat", "RESTful API", "Node.js", "数据库设计（ER 图 / 3NF）"]}, {"key": "AI / ML", "values": ["PyTorch", "VideoMAE", "LoRA", "RAG", "元学习（MAML / MetaRS）", "大模型 API", "OCR", "智能体（金蝶苍穹 · ima MCP）"]}, {"key": "网络与系统", "values": ["TCP/IP", "UDP", "DNS", "DHCP", "HTTP", "VLAN / RIP / OSPF"]}, {"key": "工具与环境", "values": ["Git", "Linux", "MySQL", "LaTeX", "GitHub Pages", "Node.js", "Scoop", "阿里云 PAI-DSW", "Lex / Yacc", "Lean 4"]}, {"key": "建模与量化", "values": ["Transformer", "Learning-to-Rank", "Python 数值模拟"]}]}], "projects": {"id": "projects", "type": "projects", "title": "项目与实践", "items": [{"title": "赛诺菲 D.I.V.E. 菲凡极客项目", "subtitle": "", "side": "3 个月项目制实践", "stack": ["Python", "大模型", "RAG"], "bullets": ["独立完成针对LongMemEval项目的记忆系统建构，完成项目ppt并答辩。", "面向长对话记忆问题，融合多路记忆检索与时间推理策略，LongMemEval 准确率 85.67 ± 0.31%（已知上界 87.90%），时间推理子集提升 4.5pp。"]}, {"title": "校园失物招领平台", "subtitle": "", "side": "后端负责人", "stack": ["Java 8", "Servlet", "JSP", "MySQL", "Tomcat"], "bullets": ["完成后端功能的开发与实现。", "负责数据库表结构设计与物品智能匹配功能实现。"]}, {"title": "大学生心理健康智能平台（软件杯 · 金蝶苍穹）", "subtitle": "", "side": "前端开发 · 智能体开发", "stack": ["React 18", "TypeScript", "UmiJS 4", "KDesign", "金蝶 Agent Studio"], "bullets": ["心理问答平台：实现 login / student-chat / admin-workbench / counselor-dashboard 四类角色页面，拆分为自包含页面嵌入金蝶苍穹平台。", "心理预警系统：基于 UmiJS 4 + KDesign 搭建预警工作台前端；心理健康智能体：基于金蝶 AI 苍穹 Agent Studio 结合 ima 知识库（MCP 连接器）提供咨询知识检索。"]}, {"title": "AI 辅助翻译助手（Electron 桌面应用）", "subtitle": "", "side": "软件著作权", "stack": ["Electron", "Node.js", "大模型 API", "OCR"], "bullets": ["基于 Electron + Node.js 开发跨平台桌面翻译工具，集成大模型文本翻译与图片 OCR 识别。", "独立完成需求、开发到软件著作权申请的全流程。"]}, {"title": "StockTransformer 量化选股模型", "subtitle": "", "side": "THU-BDC 2026", "stack": ["PyTorch", "阿里云 PAI-DSW"], "bullets": ["构建 Listwise Learning-to-Rank Transformer 选股模型，输入 197 维量价特征。", "采用等权 Top-5 持仓 5 日策略，基于阿里云 PAI-DSW 完成训练。"]}]}}, "en": {"name": "Alan Yuan", "nameSub": "苑泽宇", "sections": [{"id": "education", "type": "education", "title": "Education", "items": [{"title": "Sichuan University", "subtitle": "College of Computer Science · Software Engineering", "side": "Chengdu, China", "stack": [], "bullets": ["Undergraduate student, 2024 intake", "GPA 3.85", "English: CET-4 530, CET-6 591", "Mathematics: Calculus 95 / 88 (I / II), Linear Algebra 90, Probability & Statistics 98", "Core courses: Data Structures, Operating Systems, Networks, Databases, Computer Organization, Discrete Math, Compilers, Software Testing"]}]}, {"id": "research", "type": "projects", "title": "Research Experience", "items": [{"title": "Remote Sensing Image Fusion under Cloud Occlusion", "subtitle": "", "side": "Research Group", "stack": ["Python", "PyTorch", "Optical–SAR Multimodal Segmentation"], "bullets": ["Performed optical–SAR segmentation under modality absence and cloud occlusion, reproducing EarthMiss and MetaRS.", "Performed metric comparisons and failure case analysis."]}, {"title": "Multimodal LLM-based Child Orofacial Muscle Function Assessment System", "subtitle": "", "side": "University Innovation Program", "stack": ["PyTorch", "VideoMAE", "LoRA", "RAG"], "bullets": ["Built facial-muscle video preprocessing and training pipelines; fine-tuned VideoMAE-SSV2 with LoRA.", "Leveraged RAG over assessment knowledge to improve the interpretability of evaluation conclusions."]}]}, {"id": "projects", "type": "projects", "title": "Projects & Experience", "items": [{"title": "Sanofi D.I.V.E. Program", "subtitle": "", "side": "3-month Project-based Program", "stack": ["Python", "LLM", "RAG"], "bullets": ["Independently built the LongMemEval memory system, prepared the project slides and served as defense presenter.", "Combined multi-path memory retrieval with temporal reasoning; 85.67 ± 0.31% on LongMemEval (upper bound 87.90%), +4.5pp on temporal subset."]}, {"title": "Campus Lost-and-Found Platform", "subtitle": "", "side": "Backend Lead", "stack": ["Java 8", "Servlet", "JSP", "MySQL", "Tomcat"], "bullets": ["Developed and implemented backend features.", "Designed the database schema and implemented intelligent item-matching features."]}, {"title": "Student Mental Health Platform (Software Cup · Kingdee Cosmic)", "subtitle": "", "side": "Frontend · Agent Development", "stack": ["React 18", "TypeScript", "UmiJS 4", "KDesign", "Kingdee Agent Studio"], "bullets": ["Built the Q&A platform (login / student-chat / admin-workbench / counselor-dashboard) embedded in Kingdee Cosmic.", "Built the early-warning workbench (UmiJS 4 + KDesign) and counseling agent on Kingdee Agent Studio with ima (MCP)."]}]}, {"id": "honors", "type": "honors", "title": "Honors & Awards", "items": [{"text": "National Scholarship"}, {"text": "Sichuan University Outstanding Student"}, {"text": "National Computer Rank Exam, Level 2"}, {"text": "Chinese Mathematics Competition, Provincial First Prize"}, {"text": "Mathematical Contest in Modeling, Provincial 2nd Prize"}, {"text": "Sanofi D.I.V.E. NextGen Scholarship & Fast-Track"}]}, {"id": "skills", "type": "skills", "title": "Skills", "rows": [{"key": "Languages", "values": ["Python", "Java", "C / C++", "JavaScript", "TypeScript", "Rust"]}, {"key": "Frontend", "values": ["React 18", "Vue.js", "UmiJS 4", "KDesign", "D3.js", "HTML / CSS"]}, {"key": "Backend & Databases", "values": ["Servlet / JSP", "JDBC", "Tomcat", "RESTful API", "Node.js", "Database Design (ER / 3NF)"]}, {"key": "AI / ML", "values": ["PyTorch", "VideoMAE", "LoRA", "RAG", "Meta-Learning (MAML / MetaRS)", "LLM APIs", "OCR", "Agent Dev (Kingdee Cosmic · ima MCP)"]}, {"key": "Networking & Systems", "values": ["TCP/IP", "UDP", "DNS", "DHCP", "HTTP", "VLAN / RIP / OSPF"]}, {"key": "Tools & Environment", "values": ["Git", "Linux", "MySQL", "LaTeX", "GitHub Pages", "Node.js", "Scoop", "PAI-DSW", "Lex/Yacc", "Lean 4"]}, {"key": "Modeling & Quant", "values": ["Transformer", "Learning-to-Rank", "Python Numerical Simulation"]}]}], "projects": {"id": "projects", "type": "projects", "title": "Projects & Experience", "items": [{"title": "Sanofi D.I.V.E. Program", "subtitle": "", "side": "3-month Project-based Program", "stack": ["Python", "LLM", "RAG"], "bullets": ["Independently built the LongMemEval memory system, prepared the project slides and served as defense presenter.", "Combined multi-path memory retrieval with temporal reasoning for long-term conversational memory; reached 85.67 ± 0.31% on LongMemEval (known upper bound 87.90%) with a 4.5pp gain on the temporal-reasoning subset."]}, {"title": "Campus Lost-and-Found Platform", "subtitle": "", "side": "Backend Lead", "stack": ["Java 8", "Servlet", "JSP", "MySQL", "Tomcat"], "bullets": ["Developed and implemented backend features.", "Designed the database schema and implemented intelligent item-matching features."]}, {"title": "Student Mental Health Platform (Software Cup · Kingdee Cosmic)", "subtitle": "", "side": "Frontend · Agent Development", "stack": ["React 18", "TypeScript", "UmiJS 4", "KDesign", "Kingdee Agent Studio"], "bullets": ["Built a Q&A platform with four role-based pages (login, student-chat, admin-workbench, counselor-dashboard), delivered as self-contained pages embedded in Kingdee Cosmic.", "Built the early-warning workbench frontend with UmiJS 4 + KDesign; developed the counseling agent on Kingdee AI Cosmic Agent Studio with an ima knowledge base (MCP connector)."]}, {"title": "AI-Assisted Translation Assistant (Electron Desktop App)", "subtitle": "", "side": "Software Copyright", "stack": ["Electron", "Node.js", "LLM API", "OCR"], "bullets": ["Built a cross-platform desktop translation tool with Electron + Node.js, integrating LLM text translation and image OCR.", "Completed the full workflow from requirements and development to software copyright registration."]}, {"title": "StockTransformer Quantitative Stock-Selection Model", "subtitle": "", "side": "THU-BDC 2026", "stack": ["PyTorch", "Alibaba Cloud PAI-DSW"], "bullets": ["Built a Listwise Learning-to-Rank Transformer stock-selection model over 197-dimensional price–volume features.", "Adopted an equal-weight Top-5, 5-day holding strategy and trained the model on Alibaba Cloud PAI-DSW."]}]}}}</script>
+  <script type="application/json" id="seed-data">{"schemaVersion": 1, "common": {"email": "alan.yuan@foxmail.com", "githubText": "github.com/lixiaoshuai-git", "githubUrl": "https://github.com/lixiaoshuai-git"}, "zh": {"name": "苑泽宇", "nameSub": "Alan Yuan", "sections": [{"id": "education", "type": "education", "title": "教育背景", "items": [{"title": "四川大学", "subtitle": "计算机学院 · 软件工程（本科）", "side": "成都", "stack": [], "bullets": ["2024 级本科生", "GPA 3.85", "英语成绩：CET-4 530，CET-6 591", "数学基础：高等数学 95 / 88（上 / 下）、线性代数 90、概率统计 98", "核心课程：数据结构、操作系统、计算机网络、数据库系统、计算机组成原理、离散数学、编译原理、软件测试"]}]}, {"id": "research", "type": "projects", "title": "科研经历", "items": [{"title": "云遮挡场景下的遥感图像融合研究", "subtitle": "", "side": "课题组方向", "stack": ["Python", "PyTorch", "光学-SAR 多模态分割"], "bullets": ["围绕光学-SAR 模态缺失与云遮挡场景开展分割任务实验，复现 EarthMiss、MetaRS 等方法。", "完成实验指标对比与失败案例分析。"]}, {"title": "多模态大模型儿童口面部肌肉功能评估系统", "subtitle": "", "side": "校级大创", "stack": ["PyTorch", "VideoMAE", "LoRA", "RAG"], "bullets": ["负责面部肌肉视频数据预处理与训练流程搭建，基于 VideoMAE-SSV2 以 LoRA 做参数高效微调。", "结合 RAG 检索增强评估知识，提升评估结论的可解释性。"]}]}, {"id": "projects", "type": "projects", "title": "项目与实践", "items": [{"title": "赛诺菲 D.I.V.E. 菲凡极客项目", "subtitle": "", "side": "3 个月项目制实践", "stack": ["Python", "大模型", "RAG"], "bullets": ["独立完成针对LongMemEval项目的记忆系统建构，完成项目ppt并答辩。", "融合多路记忆检索与时间推理策略，LongMemEval 准确率 85.67 ± 0.31%（已知上界 87.90%），时间推理子集提升 4.5pp。"]}, {"title": "校园失物招领平台", "subtitle": "", "side": "后端负责人", "stack": ["Java 8", "Servlet", "JSP", "MySQL", "Tomcat"], "bullets": ["完成后端功能的开发与实现。", "负责数据库表结构设计与物品智能匹配功能实现。"]}, {"title": "大学生心理健康智能平台（软件杯 · 金蝶苍穹）", "subtitle": "", "side": "前端开发 · 智能体开发", "stack": ["React 18", "TypeScript", "UmiJS 4", "KDesign", "金蝶 Agent Studio"], "bullets": ["心理问答平台：实现 login / student-chat / admin-workbench / counselor-dashboard 四类角色页面并嵌入金蝶苍穹平台。", "心理预警系统：UmiJS 4 + KDesign 预警工作台；心理健康智能体：金蝶 Agent Studio + ima 知识库（MCP）。"]}]}, {"id": "honors", "type": "honors", "title": "荣誉与奖励", "items": [{"text": "国家奖学金"}, {"text": "四川大学优秀学生"}, {"text": "全国计算机等级考试二级"}, {"text": "全国大学生数学竞赛（非数学 A 类）省级一等奖"}, {"text": "全国大学生数学建模竞赛 省级二等奖"}, {"text": "赛诺菲 D.I.V.E. 菲凡极客 NextGen 奖学金及实习直通资格"}]}, {"id": "skills", "type": "skills", "title": "专业技能", "rows": [{"key": "编程语言", "values": ["Python", "Java", "C / C++", "JavaScript / TypeScript", "Rust"]}, {"key": "Web 开发", "values": ["React 18", "Vue.js", "UmiJS", "Node.js", "MySQL"]}, {"key": "AI / ML", "values": ["PyTorch", "LoRA", "RAG", "元学习（MAML / MetaRS）"]}, {"key": "建模与量化", "values": ["Transformer", "Learning-to-Rank", "Python 数值模拟"]}]}]}, "en": {"name": "Alan Yuan", "nameSub": "苑泽宇", "sections": [{"id": "education", "type": "education", "title": "Education", "items": [{"title": "Sichuan University", "subtitle": "College of Computer Science · Software Engineering", "side": "Chengdu, China", "stack": [], "bullets": ["Undergraduate student, 2024 intake", "GPA 3.85", "English: CET-4 530, CET-6 591", "Mathematics: Calculus 95 / 88 (I / II), Linear Algebra 90, Probability & Statistics 98", "Core courses: Data Structures, Operating Systems, Networks, Databases, Computer Organization, Discrete Math, Compilers, Software Testing"]}]}, {"id": "research", "type": "projects", "title": "Research Experience", "items": [{"title": "Remote Sensing Image Fusion under Cloud Occlusion", "subtitle": "", "side": "Research Group", "stack": ["Python", "PyTorch", "Optical–SAR Multimodal Segmentation"], "bullets": ["Performed optical–SAR segmentation under modality absence and cloud occlusion, reproducing EarthMiss and MetaRS.", "Performed metric comparisons and failure case analysis."]}, {"title": "Multimodal LLM-based Child Orofacial Muscle Function Assessment System", "subtitle": "", "side": "University Innovation Program", "stack": ["PyTorch", "VideoMAE", "LoRA", "RAG"], "bullets": ["Built facial-muscle video preprocessing and training pipelines; fine-tuned VideoMAE-SSV2 with LoRA.", "Leveraged RAG over assessment knowledge to improve the interpretability of evaluation conclusions."]}]}, {"id": "projects", "type": "projects", "title": "Projects & Experience", "items": [{"title": "Sanofi D.I.V.E. Program", "subtitle": "", "side": "3-month Project-based Program", "stack": ["Python", "LLM", "RAG"], "bullets": ["Independently built the LongMemEval memory system, prepared the project slides and served as defense presenter.", "Combined multi-path memory retrieval with temporal reasoning; 85.67 ± 0.31% on LongMemEval (upper bound 87.90%), +4.5pp on temporal subset."]}, {"title": "Campus Lost-and-Found Platform", "subtitle": "", "side": "Backend Lead", "stack": ["Java 8", "Servlet", "JSP", "MySQL", "Tomcat"], "bullets": ["Developed and implemented backend features.", "Designed the database schema and implemented intelligent item-matching features."]}, {"title": "Student Mental Health Platform (Software Cup · Kingdee Cosmic)", "subtitle": "", "side": "Frontend · Agent Development", "stack": ["React 18", "TypeScript", "UmiJS 4", "KDesign", "Kingdee Agent Studio"], "bullets": ["Built the Q&A platform (login / student-chat / admin-workbench / counselor-dashboard) embedded in Kingdee Cosmic.", "Built the early-warning workbench (UmiJS 4 + KDesign) and counseling agent on Kingdee Agent Studio with ima (MCP)."]}]}, {"id": "honors", "type": "honors", "title": "Honors & Awards", "items": [{"text": "National Scholarship"}, {"text": "Sichuan University Outstanding Student"}, {"text": "National Computer Rank Exam, Level 2"}, {"text": "Chinese Mathematics Competition, Provincial First Prize"}, {"text": "Mathematical Contest in Modeling, Provincial 2nd Prize"}, {"text": "Sanofi D.I.V.E. NextGen Scholarship & Fast-Track"}]}, {"id": "skills", "type": "skills", "title": "Skills", "rows": [{"key": "Languages", "values": ["Python", "Java", "C / C++", "JavaScript / TypeScript", "Rust"]}, {"key": "Web Development", "values": ["React 18", "Vue.js", "UmiJS", "Node.js", "MySQL"]}, {"key": "AI / ML", "values": ["PyTorch", "LoRA", "RAG", "Meta-Learning (MAML / MetaRS)"]}, {"key": "Modeling & Quant", "values": ["Transformer", "Learning-to-Rank", "Python Numerical Simulation"]}]}]}}</script>
 
 <script>
 (function () {
@@ -304,8 +311,15 @@
     dirty: false,
     password: sessionStorage.getItem('alan-resume-pw') || '',
     unlocked: !!sessionStorage.getItem('alan-resume-pw'),
-    uidCounter: 1
+    uidCounter: 1,
+    autoTranslate: localStorage.getItem('alan-autotrans') !== 'off',
+    syncBase: null
   };
+
+  // Auto-translation (bilingual editing) state
+  let transTimer = null;
+  let transQueue = Promise.resolve();
+  let transState = { kind: 'idle', msg: '' };
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -521,11 +535,14 @@
 
   // ---------------- Editor ----------------
   function enterEdit(freshData) {
+    if (transTimer) { clearTimeout(transTimer); transTimer = null; }
     state.draft = deepClone(freshData || state.published.data);
     tagIds(state.draft);
+    state.syncBase = deepClone(state.draft);
     state.activeEditLang = state.lang;
     state.dirty = false;
     state.mode = 'edit';
+    setTransStatus('idle', '');
     renderEditor();
   }
 
@@ -548,6 +565,8 @@
       <button type="button" class="btn btn-sm ${lang === 'zh' ? 'btn-primary' : ''}" data-elang="zh">中文内容</button>
       <button type="button" class="btn btn-sm ${lang === 'en' ? 'btn-primary' : ''}" data-elang="en">English 内容</button>
       <span style="font-size:12px;color:var(--muted);margin-left:6px;">（邮箱和 GitHub 链接中英文共用）</span>
+      <label class="autotrans" title="开启后：改中文会自动翻译英文，改英文会自动翻译中文"><input type="checkbox" id="autoTransChk" ${state.autoTranslate ? 'checked' : ''}/>自动翻译另一语言</label>
+      <span class="trans-status" id="transStatus"></span>
     </div>`;
 
     h += `<div class="edit-card">
@@ -623,11 +642,21 @@
     document.getElementById('edExit').onclick = exitEdit;
     document.getElementById('edHistory').onclick = openHistoryModal;
     document.getElementById('edExport').onclick = downloadBackup;
+    const chk = document.getElementById('autoTransChk');
+    if (chk) chk.onchange = () => {
+      state.autoTranslate = chk.checked;
+      try { localStorage.setItem('alan-autotrans', chk.checked ? 'on' : 'off'); } catch (e) {}
+      if (chk.checked) scheduleTranslate();
+      else { if (transTimer) { clearTimeout(transTimer); transTimer = null; } setTransStatus('idle', ''); }
+    };
+    paintTransStatus();
   }
 
-  function onFormInput() {
+  function onFormInput(e) {
+    if (e && e.target && e.target.id === 'autoTransChk') return;
     state.dirty = true;
     updateDirtyLabel();
+    scheduleTranslate();
   }
 
   function updateDirtyLabel() {
@@ -693,8 +722,12 @@
     });
   }
 
-  function switchEditLang(newLang) {
-    if (newLang !== state.activeEditLang && state.mode === 'edit') readFormToDraft();
+  async function switchEditLang(newLang) {
+    if (newLang === state.activeEditLang) return;
+    if (state.mode === 'edit') {
+      readFormToDraft();
+      await flushTranslate();
+    }
     state.activeEditLang = newLang;
     state.lang = newLang;
     try { localStorage.setItem('alan-resume-lang', newLang); } catch (e) {}
@@ -708,35 +741,56 @@
     arr.splice(ni, 0, x);
   }
 
-  function handleStructural(act, si, itemUid) {
+  async function handleStructural(act, si, itemUid) {
+    if (state.mode !== 'edit') return;
     readFormToDraft();
-    const s = state.draft[state.activeEditLang].sections[si];
+    await flushTranslate();
+    readFormToDraft();
+    const lang = state.activeEditLang;
+    const other = otherLang(lang);
+    const s = state.draft[lang].sections[si];
+    const so = findSection(state.draft[other], s.id, si);
     state.dirty = true;
-    if (act === 'add') {
+    const newItem = () => {
       const it = { title: '', subtitle: '', side: '', stack: [], bullets: [] };
       Object.defineProperty(it, '_uid', { value: uid(), enumerable: false, writable: true, configurable: true });
-      s.items.push(it);
-    } else if (act === 'add-row') {
+      return it;
+    };
+    const newRow = () => {
       const r = { key: '', values: [] };
       Object.defineProperty(r, '_uid', { value: uid(), enumerable: false, writable: true, configurable: true });
-      s.rows.push(r);
+      return r;
+    };
+    if (act === 'add') {
+      s.items.push(newItem());
+      if (so) (so.items = so.items || []).push(newItem());
+    } else if (act === 'add-row') {
+      s.rows.push(newRow());
+      if (so) (so.rows = so.rows || []).push(newRow());
     } else if (s.items) {
       const idx = s.items.findIndex(x => x._uid === itemUid);
       if (idx < 0) return;
-      if (act === 'del') { if (confirm('确定删除这个条目吗？（点发布才会公开生效）')) s.items.splice(idx, 1); else return; }
-      if (act === 'up') moveInArray(s.items, idx, -1);
-      if (act === 'down') moveInArray(s.items, idx, 1);
+      if (act === 'del') {
+        if (!confirm('确定删除这个条目吗？（点发布才会公开生效）')) return;
+        s.items.splice(idx, 1);
+        if (so && so.items && so.items[idx]) so.items.splice(idx, 1);
+      }
+      if (act === 'up') { moveInArray(s.items, idx, -1); if (so && so.items) moveInArray(so.items, idx, -1); }
+      if (act === 'down') { moveInArray(s.items, idx, 1); if (so && so.items) moveInArray(so.items, idx, 1); }
     } else if (s.rows) {
       const idx = s.rows.findIndex(x => x._uid === itemUid);
       if (idx < 0) return;
-      if (act === 'del-row') s.rows.splice(idx, 1);
-      if (act === 'up-row') moveInArray(s.rows, idx, -1);
-      if (act === 'down-row') moveInArray(s.rows, idx, 1);
+      if (act === 'del-row') { s.rows.splice(idx, 1); if (so && so.rows && so.rows[idx]) so.rows.splice(idx, 1); }
+      if (act === 'up-row') { moveInArray(s.rows, idx, -1); if (so && so.rows) moveInArray(so.rows, idx, -1); }
+      if (act === 'down-row') { moveInArray(s.rows, idx, 1); if (so && so.rows) moveInArray(so.rows, idx, 1); }
     }
+    state.syncBase = deepClone(state.draft);
     renderEditor();
   }
 
-  function doPreview() {
+  async function doPreview() {
+    readFormToDraft();
+    await flushTranslate();
     readFormToDraft();
     state.draftNormalized = stripInternal(state.draft);
     state.mode = 'preview';
@@ -745,6 +799,7 @@
 
   function exitEdit() {
     if (state.dirty && !confirm('有尚未发布的修改，确定放弃并退出编辑吗？（已发布的版本不受影响）')) return;
+    if (transTimer) { clearTimeout(transTimer); transTimer = null; }
     state.mode = 'view';
     state.draft = null;
     state.dirty = false;
@@ -754,6 +809,8 @@
   async function publish(force) {
     try {
       if (state.mode === 'edit') {
+        readFormToDraft();
+        await flushTranslate();
         readFormToDraft();
         state.draftNormalized = stripInternal(state.draft);
       }
@@ -823,9 +880,9 @@
     };
   }
 
-  function downloadBackup() {
+  async function downloadBackup() {
     let data;
-    if (state.mode === 'edit') { readFormToDraft(); data = stripInternal(state.draft); }
+    if (state.mode === 'edit') { readFormToDraft(); await flushTranslate(); readFormToDraft(); data = stripInternal(state.draft); }
     else if (state.mode === 'preview') data = state.draftNormalized;
     else data = state.published.data;
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
@@ -890,6 +947,171 @@
     }
   }
 
+  // ---------------- Bilingual auto-translation ----------------
+  function otherLang(l) { return l === 'zh' ? 'en' : 'zh'; }
+
+  function findSection(d, id, idx) {
+    const arr = (d && d.sections) || [];
+    if (id) { for (const s of arr) if (s.id === id) return s; }
+    return arr[idx] || null;
+  }
+
+  function paintTransStatus() {
+    const el = document.getElementById('transStatus');
+    if (!el) return;
+    el.textContent = transState.msg || '';
+    el.className = 'trans-status' + (transState.kind === 'busy' || transState.kind === 'pending' ? ' busy' : '') + (transState.kind === 'err' ? ' err' : '');
+  }
+
+  function setTransStatus(kind, msg) {
+    transState = { kind: kind || 'idle', msg: msg || '' };
+    paintTransStatus();
+  }
+
+  // Compare the edited language against the last synced snapshot and produce
+  // translation work items that write the result into the other language.
+  function collectSyncWork(lang) {
+    const D = state.draft, B = state.syncBase;
+    if (!D || !B) return [];
+    const A = D[lang], C = B[lang];
+    const O = D[otherLang(lang)], OC = B[otherLang(lang)];
+    if (!A || !C || !O || !OC) return [];
+    const works = [];
+
+    const addText = (kind, text, prevText, prevTarget, apply) => {
+      const cur = text == null ? '' : String(text);
+      const old = prevText == null ? '' : String(prevText);
+      if (cur === old) return;
+      if (!cur.trim()) { apply(''); return; }
+      works.push({ kind, text: cur, prevText: old, prevTarget: prevTarget == null ? '' : String(prevTarget), apply });
+    };
+
+    const mirrorArr = (aArr, bArr, ocArr, targetObj, targetKey, kind) => {
+      const arr = Array.isArray(aArr) ? aArr : [];
+      const base = Array.isArray(bArr) ? bArr : [];
+      const oc = Array.isArray(ocArr) ? ocArr : [];
+      let tgt = Array.isArray(targetObj[targetKey]) ? targetObj[targetKey] : [];
+      if (tgt.length > arr.length) tgt.length = arr.length;
+      while (tgt.length < arr.length) tgt.push('');
+      targetObj[targetKey] = tgt;
+      for (let i = 0; i < arr.length; i++) {
+        addText(kind, arr[i], base[i], oc[i], ((idx) => (t) => { tgt[idx] = t; })(i));
+      }
+    };
+
+    for (let si = 0; si < A.sections.length; si++) {
+      const sa = A.sections[si];
+      const sb = C.sections[si] || {};
+      const so = findSection(O, sa.id, si);
+      if (!so) continue;
+      const soc = findSection(OC, sa.id, si) || {};
+      addText('section', sa.title, sb.title, soc.title, t => { so.title = t; });
+      if (sa.type === 'education' || sa.type === 'projects') {
+        const aItems = sa.items || [], bItems = sb.items || [], ocItems = soc.items || [];
+        if (!Array.isArray(so.items)) so.items = [];
+        while (so.items.length < aItems.length) so.items.push({ title: '', subtitle: '', side: '', stack: [], bullets: [] });
+        if (so.items.length > aItems.length) so.items.length = aItems.length;
+        aItems.forEach((it, i) => {
+          const bit = bItems[i] || {}, ocit = ocItems[i] || {};
+          const oit = so.items[i] || (so.items[i] = {});
+          addText('title', it.title, bit.title, ocit.title, t => { oit.title = t; });
+          addText('subtitle', it.subtitle, bit.subtitle, ocit.subtitle, t => { oit.subtitle = t; });
+          addText('side', it.side, bit.side, ocit.side, t => { oit.side = t; });
+          mirrorArr(it.stack, bit.stack, ocit.stack, oit, 'stack', 'stack');
+          mirrorArr(it.bullets, bit.bullets, ocit.bullets, oit, 'bullets', 'bullet');
+        });
+      } else if (sa.type === 'honors') {
+        const aItems = sa.items || [], bItems = sb.items || [], ocItems = soc.items || [];
+        if (!Array.isArray(so.items)) so.items = [];
+        while (so.items.length < aItems.length) so.items.push({ text: '' });
+        if (so.items.length > aItems.length) so.items.length = aItems.length;
+        for (let i = 0; i < aItems.length; i++) {
+          if (!so.items[i]) so.items[i] = { text: '' };
+          addText('honor', (aItems[i] && aItems[i].text) || '', (bItems[i] && bItems[i].text) || '', (ocItems[i] && ocItems[i].text) || '', ((idx) => (t) => { so.items[idx].text = t; })(i));
+        }
+      } else if (sa.type === 'skills') {
+        const aRows = sa.rows || [], bRows = sb.rows || [], ocRows = soc.rows || [];
+        if (!Array.isArray(so.rows)) so.rows = [];
+        while (so.rows.length < aRows.length) so.rows.push({ key: '', values: [] });
+        if (so.rows.length > aRows.length) so.rows.length = aRows.length;
+        aRows.forEach((r, i) => {
+          const br = bRows[i] || {}, ocr = ocRows[i] || {};
+          const or = so.rows[i] || (so.rows[i] = { key: '', values: [] });
+          addText('skillKey', r.key, br.key, ocr.key, t => { or.key = t; });
+          mirrorArr(r.values, br.values, ocr.values, or, 'values', 'skillValue');
+        });
+      }
+    }
+    return works;
+  }
+
+  async function doTranslateSync() {
+    if (state.mode !== 'edit' || !state.draft || !state.syncBase || !state.autoTranslate) return;
+    const draftRef = state.draft;
+    readFormToDraft();
+    const lang = state.activeEditLang;
+    const works = collectSyncWork(lang);
+    if (!works.length) {
+      state.syncBase[lang] = deepClone(state.draft[lang]);
+      if (transState.kind === 'pending') setTransStatus('idle', '');
+      return;
+    }
+    setTransStatus('busy', lang === 'zh' ? '正在自动翻译英文…' : '正在自动翻译中文…');
+    const snapshot = deepClone(state.draft);
+    const results = [];
+    try {
+      for (let i = 0; i < works.length; i += 16) {
+        const chunk = works.slice(i, i + 16);
+        const r = await fetch('/api/translate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-Edit-Password': state.password },
+          body: JSON.stringify({
+            from: lang,
+            items: chunk.map(w => ({ kind: w.kind, text: w.text, prevText: w.prevText, prevTarget: w.prevTarget }))
+          })
+        });
+        const j = await r.json().catch(() => ({}));
+        if (r.status === 401) throw new Error('编辑密码已失效，请重新进入编辑');
+        if (!r.ok || !j.ok) throw new Error(j.message || ('HTTP ' + r.status));
+        const arr = j.results || [];
+        if (arr.length !== chunk.length) throw new Error('翻译服务返回结果不完整');
+        for (const t of arr) results.push(t);
+      }
+    } catch (e) {
+      setTransStatus('err', '自动翻译失败：' + (e && e.message ? e.message : e));
+      return;
+    }
+    if (state.mode !== 'edit' || state.draft !== draftRef) return;
+    works.forEach((w, i) => {
+      const t = results[i];
+      if (typeof t === 'string' && t.trim()) w.apply(t.trim());
+    });
+    state.syncBase[lang] = snapshot[lang];
+    state.syncBase[otherLang(lang)] = deepClone(state.draft[otherLang(lang)]);
+    if (collectSyncWork(lang).length) {
+      scheduleTranslate();
+    } else {
+      setTransStatus('done', lang === 'zh' ? '已自动同步英文 ✓' : '已自动同步中文 ✓');
+    }
+  }
+
+  function scheduleTranslate() {
+    if (!state.autoTranslate || state.mode !== 'edit' || !state.draft) return;
+    if (transTimer) clearTimeout(transTimer);
+    if (transState.kind !== 'busy') setTransStatus('pending', '待翻译…');
+    transTimer = setTimeout(() => {
+      transTimer = null;
+      transQueue = transQueue.then(() => doTranslateSync()).catch(e => setTransStatus('err', '自动翻译失败：' + (e && e.message ? e.message : e)));
+    }, 1200);
+  }
+
+  async function flushTranslate() {
+    if (transTimer) { clearTimeout(transTimer); transTimer = null; }
+    if (state.mode !== 'edit' || !state.draft || !state.syncBase || !state.autoTranslate) { await transQueue; return; }
+    transQueue = transQueue.then(() => doTranslateSync()).catch(e => setTransStatus('err', '自动翻译失败：' + (e && e.message ? e.message : e)));
+    await transQueue;
+  }
+
   // ---------------- Topbar wiring ----------------
   document.getElementById('langZh').onclick = () => switchViewLang('zh');
   document.getElementById('langEn').onclick = () => switchViewLang('en');
@@ -909,10 +1131,10 @@
     openPasswordModal(() => enterEdit());
   };
 
-  document.getElementById('printBtn').onclick = () => {
+  document.getElementById('printBtn').onclick = async () => {
     const prevMode = state.mode;
     let data = state.published.data;
-    if (prevMode === 'edit') { readFormToDraft(); data = stripInternal(state.draft); }
+    if (prevMode === 'edit') { readFormToDraft(); await flushTranslate(); readFormToDraft(); data = stripInternal(state.draft); }
     else if (prevMode === 'preview') data = state.draftNormalized;
     document.getElementById('view-root').innerHTML = renderReadHTML(data, state.lang);
     document.getElementById('view-root').style.display = '';
